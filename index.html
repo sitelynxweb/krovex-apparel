@@ -1,0 +1,955 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Krovex Apparel — Streetwear, Built in Los Angeles</title>
+<meta name="description" content="Krovex Apparel — hand-built streetwear from Los Angeles, released in numbered lots. Shop hoodies, tees, shorts, and accessories from Drop 003.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Inter:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   KROVEX APPAREL — EMBEDDED STYLES
+   Navy · White · Electric Blue · Garment-tag signature
+   ============================================================ */
+:root{--navy:#0a0e1a;--navy-2:#0e1424;--navy-3:#131b30;--navy-4:#1b2640;--line:rgba(255,255,255,.09);--line-2:rgba(255,255,255,.16);--ink:#ffffff;--ink-soft:#aeb7ca;--ink-mute:#6f7a92;--ink-faint:#424c63;--blue:#2d6cff;--blue-bri:#5b8cff;--blue-dim:rgba(45,108,255,.14);--blue-line:rgba(45,108,255,.4);--bone:#f1ede4;--ok:#34d399;--maxw:1280px;--radius:4px;--shadow:0 18px 50px rgba(0,0,0,.5);--ease:cubic-bezier(.4,0,.2,1)}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--navy);color:var(--ink);font-family:"Inter",system-ui,sans-serif;font-weight:400;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body.no-scroll{overflow:hidden}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+ul{list-style:none}
+:focus-visible{outline:2px solid var(--blue-bri);outline-offset:3px}
+.page{display:none}
+.display{font-family:"Archivo",sans-serif;font-weight:800;letter-spacing:-.02em;line-height:.96;text-transform:uppercase}
+.mono{font-family:"Space Mono",monospace;letter-spacing:.02em}
+.eyebrow{font-family:"Space Mono",monospace;font-size:.7rem;letter-spacing:.34em;text-transform:uppercase;color:var(--blue-bri)}
+.muted{color:var(--ink-soft)}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 24px}
+.section{padding:88px 0}
+.section-sm{padding:56px 0}
+@media(min-width:900px){.wrap{padding:0 40px}}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:40px;flex-wrap:wrap}
+.section-head h2{font-family:"Archivo",sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(1.8rem,5vw,3rem);line-height:.98;letter-spacing:-.02em}
+.section-head .eyebrow{display:block;margin-bottom:12px}
+.link-arrow{font-family:"Space Mono",monospace;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink);border-bottom:1px solid var(--blue);padding-bottom:3px;transition:color .15s,border-color .15s;white-space:nowrap;cursor:pointer}
+.link-arrow:hover{color:var(--blue-bri);border-color:var(--blue-bri)}
+.link-arrow::after{content:" →"}
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:"Space Mono",monospace;font-size:.82rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:15px 32px;border-radius:var(--radius);transition:background .18s,color .18s,transform .12s,box-shadow .18s;white-space:nowrap;cursor:pointer}
+.btn-blue{background:var(--blue);color:#fff}
+.btn-blue:hover{background:var(--blue-bri);transform:translateY(-2px);box-shadow:0 10px 30px var(--blue-dim)}
+.btn-white{background:var(--ink);color:var(--navy)}
+.btn-white:hover{background:#dfe6f5;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:var(--ink);border:1px solid var(--line-2)}
+.btn-ghost:hover{border-color:var(--blue);color:var(--blue-bri)}
+.btn-block{width:100%}
+.btn-lg{padding:18px 40px;font-size:.9rem}
+.btn:disabled{opacity:.5;cursor:not-allowed;transform:none}
+/* Ticker */
+.ticker{background:var(--blue);color:#fff;overflow:hidden;white-space:nowrap;border-bottom:1px solid rgba(255,255,255,.18)}
+.ticker-track{display:inline-flex;gap:0;padding:7px 0;animation:ticker 32s linear infinite;font-family:"Space Mono",monospace;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase}
+.ticker-track span{padding:0 26px;position:relative}
+.ticker-track span::after{content:"✦";position:absolute;right:-4px;opacity:.5}
+@keyframes ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+/* Header */
+.site-header{position:sticky;top:0;z-index:60;background:rgba(10,14,26,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;height:66px}
+.brand{font-family:"Archivo",sans-serif;font-weight:800;font-size:1.45rem;letter-spacing:.16em;text-transform:uppercase;display:flex;align-items:center;gap:8px;cursor:pointer}
+.brand .dot{width:8px;height:8px;background:var(--blue);border-radius:50%;display:inline-block;margin-bottom:2px}
+.main-nav{display:none;gap:30px}
+.main-nav a{font-family:"Space Mono",monospace;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);transition:color .15s;position:relative;padding:4px 0;cursor:pointer}
+.main-nav a:hover,.main-nav a.active{color:var(--ink)}
+.main-nav a.active::after{content:"";position:absolute;left:0;bottom:-2px;width:100%;height:2px;background:var(--blue)}
+.header-actions{display:flex;align-items:center;gap:6px}
+.icon-btn{width:42px;height:42px;display:flex;align-items:center;justify-content:center;border-radius:var(--radius);color:var(--ink);transition:background .15s;position:relative}
+.icon-btn:hover{background:var(--navy-3)}
+.icon-btn svg{width:21px;height:21px}
+.cart-count{position:absolute;top:5px;right:4px;min-width:17px;height:17px;padding:0 4px;background:var(--blue);color:#fff;border-radius:9px;font-family:"Space Mono",monospace;font-size:.62rem;font-weight:700;display:flex;align-items:center;justify-content:center;line-height:1}
+.cart-count:empty,.cart-count[data-count="0"]{display:none}
+.menu-btn{display:flex}
+@media(min-width:900px){.main-nav{display:flex}.menu-btn{display:none}}
+/* Mobile menu */
+.mobile-menu{position:fixed;inset:0;z-index:80;background:var(--navy);transform:translateX(-100%);transition:transform .32s var(--ease);display:flex;flex-direction:column;padding:24px}
+.mobile-menu.open{transform:translateX(0)}
+.mobile-menu-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:40px}
+.mobile-menu nav{display:flex;flex-direction:column;gap:4px}
+.mobile-menu nav a{font-family:"Archivo",sans-serif;font-weight:800;text-transform:uppercase;font-size:2rem;letter-spacing:-.01em;padding:10px 0;border-bottom:1px solid var(--line);transition:color .15s,padding-left .15s;cursor:pointer}
+.mobile-menu nav a:hover{color:var(--blue-bri);padding-left:10px}
+.mobile-menu-foot{margin-top:auto;display:flex;gap:18px;padding-top:24px}
+.mobile-menu-foot a{font-family:"Space Mono",monospace;font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);cursor:pointer}
+/* Cart Drawer */
+.overlay{position:fixed;inset:0;z-index:90;background:rgba(4,6,12,.6);opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s;backdrop-filter:blur(2px)}
+.overlay.show{opacity:1;visibility:visible}
+.cart-drawer{position:fixed;top:0;right:0;bottom:0;z-index:100;width:min(420px,100%);background:var(--navy-2);border-left:1px solid var(--line);transform:translateX(100%);transition:transform .34s var(--ease);display:flex;flex-direction:column}
+.cart-drawer.open{transform:translateX(0)}
+.cart-head{display:flex;align-items:center;justify-content:space-between;padding:22px 22px 18px;border-bottom:1px solid var(--line)}
+.cart-head h3{font-family:"Archivo",sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:.04em;font-size:1.1rem}
+.cart-head .mono{font-size:.72rem;color:var(--ink-mute)}
+.cart-body{flex:1;overflow-y:auto;padding:8px 22px}
+.cart-empty{text-align:center;padding:60px 20px;color:var(--ink-mute)}
+.cart-empty .display{font-size:1.4rem;color:var(--ink-soft);margin-bottom:8px}
+.cart-line{display:flex;gap:14px;padding:18px 0;border-bottom:1px solid var(--line)}
+.cart-line-img{width:74px;height:90px;border-radius:var(--radius);object-fit:cover;background:var(--navy-4);flex-shrink:0}
+.cart-line-info{flex:1;min-width:0}
+.cart-line-name{font-weight:600;font-size:.92rem;line-height:1.3;margin-bottom:3px}
+.cart-line-meta{font-family:"Space Mono",monospace;font-size:.68rem;color:var(--ink-mute);text-transform:uppercase;letter-spacing:.04em;margin-bottom:10px}
+.cart-line-bottom{display:flex;align-items:center;justify-content:space-between}
+.qty{display:inline-flex;align-items:center;border:1px solid var(--line-2);border-radius:var(--radius)}
+.qty button{width:28px;height:28px;display:flex;align-items:center;justify-content:center;color:var(--ink-soft);font-size:1rem;transition:color .15s}
+.qty button:hover{color:var(--ink)}
+.qty span{width:30px;text-align:center;font-family:"Space Mono",monospace;font-size:.8rem}
+.cart-line-price{font-family:"Space Mono",monospace;font-size:.9rem;font-weight:700}
+.cart-line-remove{font-family:"Space Mono",monospace;font-size:.64rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-mute);margin-top:6px;transition:color .15s;cursor:pointer}
+.cart-line-remove:hover{color:#ff6b6b}
+.cart-foot{padding:20px 22px;border-top:1px solid var(--line);background:var(--navy)}
+.cart-subtotal{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px}
+.cart-subtotal .label{font-family:"Space Mono",monospace;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)}
+.cart-subtotal .val{font-family:"Space Mono",monospace;font-size:1.3rem;font-weight:700}
+.cart-ship-note{font-size:.74rem;color:var(--ink-mute);margin-bottom:16px}
+.cart-ship-note b{color:var(--blue-bri)}
+#paypal-cart-buttons{margin-top:12px;min-height:0}
+.cart-paypal-note{font-family:"Space Mono",monospace;font-size:.6rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-faint);text-align:center;margin-top:10px}
+/* Product Card */
+.product-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+@media(min-width:680px){.product-grid{grid-template-columns:repeat(3,1fr);gap:20px}}
+@media(min-width:1000px){.product-grid{grid-template-columns:repeat(4,1fr)}}
+.pcard{position:relative;display:flex;flex-direction:column}
+.pcard-media{position:relative;aspect-ratio:4/5;border-radius:var(--radius);overflow:hidden;background:radial-gradient(120% 80% at 70% 10%,rgba(45,108,255,.22),transparent 60%),linear-gradient(160deg,#16203a,#0c1322);border:1px solid var(--line);cursor:pointer}
+.pcard-fallback{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:18px;z-index:0}
+.pcard-fallback .fb-mark{font-family:"Archivo",sans-serif;font-weight:800;text-transform:uppercase;font-size:1.1rem;letter-spacing:.04em;color:var(--gray-500)}
+.pcard-fallback .fb-sku{font-family:"Space Mono",monospace;font-size:.64rem;letter-spacing:.1em;color:var(--ink-faint)}
+.pcard-media img{position:relative;z-index:1;width:100%;height:100%;object-fit:cover;transition:transform .55s var(--ease),opacity .4s}
+.pcard-media img.alt{position:absolute;inset:0;opacity:0;z-index:2}
+.pcard:hover .pcard-media img.main{transform:scale(1.04)}
+.pcard:hover .pcard-media img.alt{opacity:1}
+.pcard-tag{position:absolute;top:10px;left:10px;z-index:3;font-family:"Space Mono",monospace;font-size:.58rem;letter-spacing:.1em;text-transform:uppercase;background:rgba(10,14,26,.7);backdrop-filter:blur(6px);color:var(--ink-soft);padding:4px 8px;border-radius:3px;border:1px solid var(--line)}
+.pcard-badge{position:absolute;top:10px;right:10px;z-index:3;font-family:"Space Mono",monospace;font-size:.58rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:var(--blue);color:#fff;padding:4px 9px;border-radius:3px}
+.pcard-badge.value{background:var(--ok);color:#04231a}
+.pcard-quick{position:absolute;left:10px;right:10px;bottom:10px;z-index:3;opacity:0;transform:translateY(8px);transition:opacity .2s,transform .2s}
+.pcard:hover .pcard-quick{opacity:1;transform:translateY(0)}
+.pcard-quick button{width:100%;background:var(--ink);color:var(--navy);font-family:"Space Mono",monospace;font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:11px;border-radius:var(--radius);transition:background .15s}
+.pcard-quick button:hover{background:var(--blue);color:#fff}
+.pcard-info{padding:14px 2px 4px;display:flex;flex-direction:column;gap:4px}
+.pcard-name{font-weight:600;font-size:.92rem;line-height:1.3;cursor:pointer}
+.pcard-row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.pcard-price{font-family:"Space Mono",monospace;font-size:.92rem;font-weight:700}
+.pcard-price .was{color:var(--ink-faint);text-decoration:line-through;font-weight:400;margin-right:6px;font-size:.8rem}
+.pcard-cat{font-family:"Space Mono",monospace;font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-mute)}
+.pcard-dots{display:flex;gap:5px}
+.swatch{width:11px;height:11px;border-radius:50%;border:1px solid var(--line-2)}
+.sw-Navy{background:#243a6b}.sw-Black{background:#15171d}.sw-Bone{background:var(--bone)}.sw-Slate{background:#4a5878}.sw-Indigo{background:#2a3566}.sw-Mixed,.sw-Multi{background:linear-gradient(135deg,#243a6b 50%,var(--bone) 50%)}
+/* Hero */
+.hero{position:relative;min-height:88svh;display:flex;align-items:flex-end;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero-bg{position:absolute;inset:0;z-index:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover;opacity:.55}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,14,26,.35) 0%,rgba(10,14,26,.55) 55%,rgba(10,14,26,.96) 100%)}
+.hero-bg::before{content:"";position:absolute;inset:0;z-index:1;background:radial-gradient(70% 50% at 80% 20%,rgba(45,108,255,.25),transparent 70%)}
+.hero-inner{position:relative;z-index:2;width:100%;padding:0 0 70px}
+.hero-lot{display:inline-flex;align-items:center;gap:10px;font-family:"Space Mono",monospace;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--blue-bri);border:1px solid var(--blue-line);border-radius:40px;padding:7px 16px;margin-bottom:24px}
+.hero h1{font-family:"Archivo",sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(3rem,12vw,8.5rem);line-height:.9;letter-spacing:-.03em;margin-bottom:20px}
+.hero h1 .blue{color:var(--blue)}
+.hero p.lead{font-size:clamp(1rem,2.4vw,1.2rem);color:var(--ink-soft);max-width:46ch;margin-bottom:32px;line-height:1.6}
+.hero-btns{display:flex;flex-wrap:wrap;gap:12px}
+/* Band */
+.band{background:var(--ink);color:var(--navy);overflow:hidden;white-space:nowrap;padding:14px 0}
+.band-track{display:inline-flex;animation:ticker 26s linear infinite}
+.band-track span{font-family:"Archivo",sans-serif;font-weight:800;text-transform:uppercase;font-size:1.5rem;letter-spacing:-.01em;padding:0 22px}
+.band-track span .o{color:var(--blue)}
+/* Category tiles */
+.cat-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+@media(min-width:760px){.cat-grid{grid-template-columns:repeat(4,1fr)}}
+.cat-tile{position:relative;aspect-ratio:3/4;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);display:flex;align-items:flex-end;background:linear-gradient(160deg,#16203a,#0c1322);cursor:pointer}
+.cat-tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.62;transition:transform .5s var(--ease),opacity .3s;z-index:0}
+.cat-tile:hover img{transform:scale(1.06);opacity:.8}
+.cat-tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(10,14,26,.85));z-index:1}
+.cat-tile-ph{width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:linear-gradient(160deg,#16203a,#0c1322);min-height:240px}.cat-tile-ph span{font-family:"Archivo",sans-serif;font-weight:800;font-size:1.4rem;text-transform:uppercase;letter-spacing:.04em;color:#2a3a5a}
+.cat-tile-label{position:relative;z-index:2;padding:18px;width:100%;display:flex;align-items:center;justify-content:space-between}
+.cat-tile-label h3{font-family:"Archivo",sans-serif;font-weight:800;text-transform:uppercase;font-size:1.25rem;letter-spacing:.01em}
+.cat-tile-label .mono{font-size:.66rem;color:var(--ink-soft)}
+.cat-tile-arrow{color:var(--blue-bri);font-size:1.1rem}
+/* Split */
+.split{display:grid;grid-template-columns:1fr;gap:0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+@media(min-width:860px){.split{grid-template-columns:1fr 1fr}}
+.split-media{position:relative;min-height:340px;background:linear-gradient(160deg,#16203a,#0c1322)}
+.split-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.split-text{padding:48px 36px;display:flex;flex-direction:column;justify-content:center;gap:18px;background:var(--navy-2)}
+.split-text h2{font-family:"Archivo",sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(1.8rem,4vw,2.6rem);line-height:1;letter-spacing:-.02em}
+.split-text p{color:var(--ink-soft)}
+/* Props */
+.props{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+@media(min-width:760px){.props{grid-template-columns:repeat(4,1fr)}}
+.prop{background:var(--navy);padding:28px 22px}
+.prop .mono{font-size:.66rem;color:var(--blue-bri);letter-spacing:.16em;text-transform:uppercase}
+.prop h4{font-family:"Archivo",sans-serif;font-weight:800;text-transform:uppercase;font-size:1.05rem;margin:10px 0 6px;letter-spacing:.01em}
+.prop p{font-size:.84rem;color:var(--ink-mute);line-height:1.5}
+/* Page head */
+.page-head{border-bottom:1px solid var(--line);padding:54px 0 44px;background:linear-gradient(180deg,var(--navy-2),var(--navy));position:relative;overflow:hidden}
+.page-head::before{content:"";position:absolute;top:-40%;right:-10%;width:480px;height:480px;background:radial-gradient(circle,rgba(45,108,255,.16),transparent 65%)}
+.page-head .wrap{position:relative;z-index:1}
+.breadcrumb{font-family:"Space Mono",monospace;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-mute);margin-bottom:14px}
+.breadcrumb a{cursor:pointer}
+.breadcrumb a:hover{color:var(--ink)}
+.breadcrumb span{color:var(--blue-bri)}
+.page-head h1{font-family:"Archivo",sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(2.4rem,7vw,4.6rem);line-height:.94;letter-spacing:-.02em}
+.page-head p{color:var(--ink-soft);max-width:54ch;margin-top:16px}
+/* Shop */
+.shop-layout{padding:40px 0 96px}
+.shop-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:28px}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filter-chip{font-family:"Space Mono",monospace;font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;padding:9px 16px;border:1px solid var(--line-2);border-radius:40px;color:var(--ink-soft);transition:all .15s;cursor:pointer}
+.filter-chip:hover{border-color:var(--blue);color:var(--ink)}
+.filter-chip.active{background:var(--blue);border-color:var(--blue);color:#fff}
+.shop-count{font-family:"Space Mono",monospace;font-size:.74rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-mute)}
+.sort-select{font-family:"Space Mono",monospace;font-size:.74rem;letter-spacing:.06em;text-transform:uppercase;background:var(--navy-3);color:var(--ink);border:1px solid var(--line-2);border-radius:var(--radius);padding:9px 14px;cursor:pointer}
+/* PDP */
+.pdp{padding:36px 0 90px}
+.pdp-grid{display:grid;grid-template-columns:1fr;gap:36px}
+@media(min-width:900px){.pdp-grid{grid-template-columns:1.05fr .95fr;gap:54px;align-items:start}}
+.pdp-gallery{display:flex;flex-direction:column;gap:12px}
+@media(min-width:900px){.pdp-gallery{position:sticky;top:84px}}
+.pdp-main{position:relative;aspect-ratio:4/5;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:linear-gradient(160deg,#16203a,#0c1322)}
+.pdp-main img{width:100%;height:100%;object-fit:cover}
+.pdp-thumbs{display:flex;gap:12px}
+.pdp-thumb{width:84px;aspect-ratio:4/5;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);cursor:pointer;opacity:.55;transition:opacity .15s,border-color .15s;background:var(--navy-4)}
+.pdp-thumb.active,.pdp-thumb:hover{opacity:1;border-color:var(--blue)}
+.pdp-thumb img{width:100%;height:100%;object-fit:cover}
+.pdp-info .mono-sku{font-family:"Space Mono",monospace;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-mute);display:flex;gap:16px;margin-bottom:16px}
+.pdp-info h1{font-family:"Archivo",sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(1.8rem,4.5vw,2.8rem);line-height:.98;letter-spacing:-.02em;margin-bottom:14px}
+.pdp-price{display:flex;align-items:baseline;gap:12px;margin-bottom:22px}
+.pdp-price .now{font-family:"Space Mono",monospace;font-size:1.5rem;font-weight:700}
+.pdp-price .was{font-family:"Space Mono",monospace;color:var(--ink-faint);text-decoration:line-through}
+.pdp-price .off{font-family:"Space Mono",monospace;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;background:var(--blue-dim);color:var(--blue-bri);padding:3px 8px;border-radius:3px}
+.pdp-blurb{color:var(--ink-soft);line-height:1.7;margin-bottom:26px}
+.opt-label{font-family:"Space Mono",monospace;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:10px;display:flex;justify-content:space-between}
+.opt-label .req{color:#ff8080}
+.size-grid{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.size-opt{min-width:48px;padding:11px 14px;border:1px solid var(--line-2);border-radius:var(--radius);font-family:"Space Mono",monospace;font-size:.82rem;text-transform:uppercase;transition:all .14s;cursor:pointer}
+.size-opt:hover{border-color:var(--blue)}
+.size-opt.active{background:var(--ink);color:var(--navy);border-color:var(--ink)}
+.color-opts{display:flex;gap:10px;margin-bottom:26px;flex-wrap:wrap}
+.color-opt{display:flex;align-items:center;gap:8px;padding:8px 14px 8px 10px;border:1px solid var(--line-2);border-radius:40px;font-size:.8rem;transition:all .14s;cursor:pointer}
+.color-opt:hover{border-color:var(--blue)}
+.color-opt.active{border-color:var(--ink)}
+.color-opt .swatch{width:14px;height:14px}
+.pdp-actions{display:flex;gap:12px;margin-bottom:14px}
+.pdp-actions .qty{flex-shrink:0}
+.pdp-actions .qty button{width:46px;height:auto;align-self:stretch}
+.pdp-actions .qty span{width:40px}
+.pdp-paypal-wrap{margin-top:8px;padding-top:20px;border-top:1px solid var(--line)}
+.pdp-paypal-note{font-family:"Space Mono",monospace;font-size:.62rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-faint);margin-bottom:12px}
+.pdp-details{margin-top:30px;border-top:1px solid var(--line);padding-top:24px}
+.pdp-details h4{font-family:"Space Mono",monospace;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:14px}
+.pdp-details ul{display:flex;flex-direction:column;gap:9px}
+.pdp-details li{font-size:.88rem;color:var(--ink-soft);padding-left:20px;position:relative}
+.pdp-details li::before{content:"—";position:absolute;left:0;color:var(--blue)}
+.pdp-ship-row{display:flex;gap:22px;margin-top:22px;flex-wrap:wrap}
+.pdp-ship-row div{font-size:.78rem;color:var(--ink-mute);display:flex;align-items:center;gap:8px}
+.pdp-ship-row svg{width:16px;height:16px;color:var(--blue-bri)}
+/* Lookbook */
+.lookbook-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;grid-auto-flow:dense}
+@media(min-width:760px){.lookbook-grid{grid-template-columns:repeat(3,1fr);gap:16px}}
+.look{position:relative;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:linear-gradient(160deg,#16203a,#0c1322)}
+.look img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+.look:hover img{transform:scale(1.05)}
+.look.tall{grid-row:span 2}
+.look-tag{position:absolute;left:12px;bottom:12px;font-family:"Space Mono",monospace;font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;background:rgba(10,14,26,.7);backdrop-filter:blur(6px);padding:5px 10px;border-radius:3px;border:1px solid var(--line)}
+/* Blog */
+.blog-list{display:grid;grid-template-columns:1fr;gap:36px}
+@media(min-width:800px){.blog-list{grid-template-columns:1fr 1fr}}
+.post-card{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--navy-2);display:flex;flex-direction:column;transition:border-color .2s,transform .2s;cursor:pointer}
+.post-card:hover{border-color:var(--blue-line);transform:translateY(-3px)}
+.post-media{aspect-ratio:16/10;background:linear-gradient(160deg,#16203a,#0c1322);position:relative}
+.post-media img{width:100%;height:100%;object-fit:cover}
+.post-body{padding:26px 24px 30px}
+.post-meta{font-family:"Space Mono",monospace;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--blue-bri);margin-bottom:12px;display:flex;gap:14px}
+.post-meta .sep{color:var(--ink-faint)}
+.post-card h3{font-family:"Archivo",sans-serif;font-weight:800;text-transform:uppercase;font-size:1.4rem;line-height:1;letter-spacing:-.01em;margin-bottom:12px}
+.post-card p{color:var(--ink-soft);font-size:.92rem;margin-bottom:18px}
+/* Article */
+.article{max-width:740px;margin:0 auto;padding:50px 40px 90px}
+.article img.hero-img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:var(--radius);border:1px solid var(--line);margin-bottom:36px;background:var(--navy-3)}
+.article h2{font-family:"Archivo",sans-serif;font-weight:800;text-transform:uppercase;font-size:1.6rem;letter-spacing:-.01em;margin:38px 0 16px}
+.article p{color:var(--ink-soft);margin-bottom:20px;line-height:1.8}
+.article p.lead{font-size:1.15rem;color:var(--ink)}
+.article blockquote{border-left:2px solid var(--blue);padding:6px 0 6px 24px;margin:28px 0;font-family:"Archivo",sans-serif;font-weight:600;font-size:1.3rem;line-height:1.3;text-transform:uppercase;letter-spacing:-.01em}
+/* FAQ */
+.faq-list{max-width:820px;margin:0 auto;border-top:1px solid var(--line)}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-q{width:100%;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:26px 0;text-align:left;transition:color .15s;cursor:pointer}
+.faq-q:hover{color:var(--blue-bri)}
+.faq-q h3{font-family:"Archivo",sans-serif;font-weight:700;text-transform:uppercase;font-size:1.1rem;letter-spacing:.01em}
+.faq-icon{flex-shrink:0;width:22px;height:22px;position:relative}
+.faq-icon::before,.faq-icon::after{content:"";position:absolute;background:var(--blue);transition:transform .25s}
+.faq-icon::before{top:10px;left:0;width:22px;height:2px}
+.faq-icon::after{top:0;left:10px;width:2px;height:22px}
+.faq-item.open .faq-icon::after{transform:scaleY(0)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s var(--ease)}
+.faq-a-inner{padding:0 0 26px;color:var(--ink-soft);line-height:1.7;max-width:64ch}
+.faq-item.open .faq-a{max-height:340px}
+/* Size guide */
+.size-tabs{display:flex;gap:8px;margin-bottom:24px;flex-wrap:wrap}
+.size-table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius)}
+table.size-table{width:100%;border-collapse:collapse;min-width:520px}
+.size-table th,.size-table td{padding:14px 18px;text-align:left;font-size:.9rem;border-bottom:1px solid var(--line)}
+.size-table th{font-family:"Space Mono",monospace;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--blue-bri);background:var(--navy-2)}
+.size-table td{font-family:"Space Mono",monospace;color:var(--ink-soft)}
+.size-table td:first-child{color:var(--ink);font-weight:700}
+.size-table tr:last-child td{border-bottom:none}
+.size-table tbody tr:hover{background:var(--navy-2)}
+.size-note{display:flex;gap:14px;align-items:flex-start;margin-top:24px;padding:20px;background:var(--navy-2);border:1px solid var(--line);border-radius:var(--radius)}
+.size-note svg{width:22px;height:22px;color:var(--blue-bri);flex-shrink:0;margin-top:2px}
+.size-note p{font-size:.88rem;color:var(--ink-soft)}
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:1fr;gap:48px}
+@media(min-width:860px){.contact-grid{grid-template-columns:1fr 1fr;gap:64px}}
+.contact-info h3{font-family:"Archivo",sans-serif;font-weight:800;text-transform:uppercase;font-size:1.4rem;margin-bottom:20px;letter-spacing:-.01em}
+.contact-block{margin-bottom:26px}
+.contact-block .mono{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--blue-bri);display:block;margin-bottom:6px}
+.contact-block a,.contact-block p{font-size:1rem;color:var(--ink-soft)}
+.contact-block a:hover{color:var(--ink)}
+.field{margin-bottom:18px}
+.field label{display:block;font-family:"Space Mono",monospace;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:8px}
+.field input,.field textarea,.field select{width:100%;background:var(--navy-3);border:1px solid var(--line-2);color:var(--ink);border-radius:var(--radius);padding:14px 16px;font-family:"Inter",sans-serif;font-size:.95rem;transition:border-color .15s,box-shadow .15s}
+.field input::placeholder,.field textarea::placeholder{color:var(--ink-faint)}
+.field input:focus,.field textarea:focus,.field select:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px var(--blue-dim)}
+.field textarea{resize:vertical;min-height:140px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:560px){.form-row{grid-template-columns:1fr}}
+.form-ok{display:none;padding:16px 18px;background:rgba(52,211,153,.1);border:1px solid rgba(52,211,153,.35);border-radius:var(--radius);color:var(--ok);font-size:.9rem;margin-bottom:18px}
+.form-ok.show{display:block}
+/* Policy */
+.policy{max-width:780px;margin:0 auto;padding:50px 0 90px}
+.policy h2{font-family:"Archivo",sans-serif;font-weight:800;text-transform:uppercase;font-size:1.5rem;letter-spacing:-.01em;margin:40px 0 16px}
+.policy h2:first-child{margin-top:0}
+.policy p{color:var(--ink-soft);margin-bottom:16px;line-height:1.8}
+.policy ul.dash{margin:0 0 20px;display:flex;flex-direction:column;gap:10px}
+.policy ul.dash li{color:var(--ink-soft);padding-left:22px;position:relative;line-height:1.6}
+.policy ul.dash li::before{content:"—";position:absolute;left:0;color:var(--blue)}
+.policy-toc{background:var(--navy-2);border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px;margin-bottom:40px}
+.policy-toc .mono{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--blue-bri);display:block;margin-bottom:14px}
+.policy-toc ul{display:flex;flex-direction:column;gap:8px}
+.policy-toc a{font-size:.92rem;color:var(--ink-soft);transition:color .15s}
+.policy-toc a:hover{color:var(--ink)}
+.ship-table{display:grid;grid-template-columns:1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin:8px 0 24px}
+@media(min-width:600px){.ship-table{grid-template-columns:repeat(3,1fr)}}
+.ship-cell{background:var(--navy);padding:22px}
+.ship-cell .mono{font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;color:var(--blue-bri)}
+.ship-cell h4{font-family:"Archivo",sans-serif;font-weight:800;text-transform:uppercase;font-size:1.2rem;margin:8px 0 4px}
+.ship-cell p{font-size:.84rem;color:var(--ink-mute);margin:0}
+/* Newsletter */
+.newsletter{background:var(--navy-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);position:relative;overflow:hidden}
+.newsletter::before{content:"";position:absolute;top:-50%;left:-5%;width:420px;height:420px;background:radial-gradient(circle,rgba(45,108,255,.18),transparent 65%)}
+.newsletter .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1fr;gap:30px;align-items:center}
+@media(min-width:860px){.newsletter .wrap{grid-template-columns:1.1fr 1fr;gap:60px}}
+.newsletter h2{font-family:"Archivo",sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(1.8rem,4.5vw,2.8rem);line-height:.96;letter-spacing:-.02em}
+.newsletter p{color:var(--ink-soft);margin-top:14px;max-width:42ch}
+.news-form{display:flex;gap:10px;flex-wrap:wrap}
+.news-form input{flex:1;min-width:200px;background:var(--navy);border:1px solid var(--line-2);color:var(--ink);border-radius:var(--radius);padding:16px 18px;font-size:.95rem;font-family:"Inter",sans-serif}
+.news-form input:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px var(--blue-dim)}
+.news-ok{font-family:"Space Mono",monospace;font-size:.8rem;color:var(--ok);margin-top:12px;display:none;letter-spacing:.04em}
+.news-ok.show{display:block}
+.news-fine{font-family:"Space Mono",monospace;font-size:.62rem;letter-spacing:.04em;color:var(--ink-faint);margin-top:14px;text-transform:uppercase}
+/* Footer */
+.site-footer{background:var(--navy);border-top:1px solid var(--line);padding:64px 0 28px}
+.footer-top{display:grid;grid-template-columns:1fr;gap:40px;margin-bottom:48px}
+@media(min-width:760px){.footer-top{grid-template-columns:2fr 1fr 1fr 1fr;gap:30px}}
+.footer-brand .brand{font-size:1.6rem;margin-bottom:16px}
+.footer-brand p{color:var(--ink-mute);font-size:.88rem;max-width:34ch;line-height:1.6}
+.footer-col h4{font-family:"Space Mono",monospace;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:18px}
+.footer-col ul{display:flex;flex-direction:column;gap:11px}
+.footer-col a{font-size:.88rem;color:var(--ink-mute);transition:color .15s;cursor:pointer}
+.footer-col a:hover{color:var(--ink)}
+.socials{display:flex;gap:10px;margin-top:6px}
+.socials a{width:40px;height:40px;border:1px solid var(--line-2);border-radius:var(--radius);display:flex;align-items:center;justify-content:center;color:var(--ink-soft);transition:all .15s}
+.socials a:hover{border-color:var(--blue);color:var(--blue-bri);background:var(--blue-dim)}
+.socials svg{width:18px;height:18px}
+.footer-bottom{border-top:1px solid var(--line);padding-top:26px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
+.footer-bottom p{font-family:"Space Mono",monospace;font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-faint)}
+.pay-icons{display:flex;gap:8px;align-items:center}
+.pay-icons span{font-family:"Space Mono",monospace;font-size:.6rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-mute);border:1px solid var(--line);border-radius:3px;padding:5px 9px}
+/* Toast */
+.toast-wrap{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);z-index:200;display:flex;flex-direction:column;gap:10px;align-items:center;pointer-events:none}
+.toast{background:var(--ink);color:var(--navy);border-radius:var(--radius);padding:14px 22px;font-family:"Space Mono",monospace;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;box-shadow:var(--shadow);display:flex;align-items:center;gap:12px;opacity:0;transform:translateY(20px);transition:opacity .25s,transform .25s;pointer-events:auto}
+.toast.show{opacity:1;transform:translateY(0)}
+.toast .tick{width:18px;height:18px;background:var(--blue);border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:.7rem}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.001ms !important;transition-duration:.01ms !important}}
+</style>
+</head>
+<body>
+
+<!-- ═══ TICKER ═══ -->
+<div class="ticker"><div class="ticker-track"><span>Drop 003 — Lot //003 live now</span><span>Free US shipping over $150</span><span>Hand-built in Los Angeles</span><span>30-day easy returns</span><span>New: Service Cargo + Overpass Hoodie</span><span>Drop 003 — Lot //003 live now</span><span>Free US shipping over $150</span><span>Hand-built in Los Angeles</span><span>30-day easy returns</span><span>New: Service Cargo + Overpass Hoodie</span></div></div>
+
+<!-- ═══ HEADER ═══ -->
+<header class="site-header">
+  <div class="wrap header-inner">
+    <button class="icon-btn menu-btn" id="menuOpen" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    <span class="brand" onclick="nav('home')">Krovex<span class="dot"></span></span>
+    <nav class="main-nav">
+      <a data-navpage="shop" onclick="nav('shop')">Shop</a>
+      <a data-navpage="lookbook" onclick="nav('lookbook')">Lookbook</a>
+      <a data-navpage="about" onclick="nav('about')">About</a>
+      <a data-navpage="blog" onclick="nav('blog')">Journal</a>
+      <a data-navpage="faq" onclick="nav('faq')">Help</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" aria-label="Search" onclick="KVX.toast('Search coming soon')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></button>
+      <button class="icon-btn" id="cartOpen" aria-label="Open cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="cart-count" data-count="0">0</span></button>
+    </div>
+  </div>
+</header>
+
+<!-- ═══ MOBILE MENU ═══ -->
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu-top">
+    <span class="brand" onclick="nav('home');closeMobileMenu()">Krovex<span class="dot"></span></span>
+    <button class="icon-btn" id="menuClose" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+  <nav>
+    <a onclick="nav('home');closeMobileMenu()">Home</a>
+    <a onclick="nav('shop');closeMobileMenu()">Shop</a>
+    <a onclick="nav('lookbook');closeMobileMenu()">Lookbook</a>
+    <a onclick="nav('about');closeMobileMenu()">About</a>
+    <a onclick="nav('blog');closeMobileMenu()">Journal</a>
+    <a onclick="nav('faq');closeMobileMenu()">Help</a>
+  </nav>
+  <div class="mobile-menu-foot">
+    <a onclick="nav('contact');closeMobileMenu()">Contact</a>
+    <a onclick="nav('size-guide');closeMobileMenu()">Sizing</a>
+    <a onclick="nav('shipping');closeMobileMenu()">Shipping</a>
+  </div>
+</div>
+
+<!-- ═══ OVERLAY + CART DRAWER ═══ -->
+<div class="overlay" id="overlay"></div>
+<aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart">
+  <div class="cart-head">
+    <div><h3>Your Cart</h3><span class="mono">Lot //003</span></div>
+    <button class="icon-btn" id="cartClose" aria-label="Close cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+  <div class="cart-body"></div>
+  <div class="cart-foot" style="display:none">
+    <div class="cart-subtotal"><span class="label">Subtotal</span><span class="val">$0.00</span></div>
+    <p class="cart-ship-note"></p>
+    <div id="paypal-cart-buttons"></div>
+    <p class="cart-paypal-note">Secure checkout · Demo sandbox — swap PayPal client-id for live</p>
+  </div>
+</aside>
+<div class="toast-wrap"></div>
+
+<!-- ═══════════════════════════════════════════════════════════
+     PAGES — shown/hidden by the nav() router
+     ═══════════════════════════════════════════════════════════ -->
+
+<!-- ─── HOME ─── -->
+<div id="pg-home" class="page">
+  <section class="hero">
+    
+    <div class="wrap hero-inner">
+      <span class="hero-lot">Lot //003 — Now Live</span>
+      <h1>Wear the<br><span class="blue">overpass.</span></h1>
+      <p class="lead">Hand-built streetwear from Los Angeles, cut heavy and released in numbered lots. When a drop sells through, it's gone.</p>
+      <div class="hero-btns">
+        <button class="btn btn-blue btn-lg" onclick="nav('shop')">Shop Drop 003</button>
+        <button class="btn btn-ghost btn-lg" onclick="nav('lookbook')">View lookbook</button>
+      </div>
+    </div>
+  </section>
+  <div class="band"><div class="band-track"><span>Heavyweight Fleece <span class="o">✦</span> Numbered Lots <span class="o">✦</span> Built in LA <span class="o">✦</span> Never Restocked <span class="o">✦</span>&nbsp;</span><span>Heavyweight Fleece <span class="o">✦</span> Numbered Lots <span class="o">✦</span> Built in LA <span class="o">✦</span> Never Restocked <span class="o">✦</span>&nbsp;</span></div></div>
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head"><div><span class="eyebrow">// Shop by category</span><h2>The Lineup</h2></div><span class="link-arrow" onclick="nav('shop')">All products</span></div>
+      <div class="cat-grid">
+        <div class="cat-tile" onclick="nav('shop',{cat:'hoodies'})"><img src="" alt="" onerror="this.remove()"><div class="cat-tile-label"><div><h3>Hoodies</h3><span class="mono">8 styles</span></div><span class="cat-tile-arrow">→</span></div></div>
+        <div class="cat-tile" onclick="nav('shop',{cat:'tees'})"><img src="" alt="" onerror="this.remove()"><div class="cat-tile-label"><div><h3>Tees</h3><span class="mono">8 styles</span></div><span class="cat-tile-arrow">→</span></div></div>
+        <div class="cat-tile" onclick="nav('shop',{cat:'shorts'})"><img src="" alt="" onerror="this.remove()"><div class="cat-tile-label"><div><h3>Shorts</h3><span class="mono">8 styles</span></div><span class="cat-tile-arrow">→</span></div></div>
+        <div class="cat-tile" onclick="nav('shop',{cat:'accessories'})"><img src="" alt="" onerror="this.remove()"><div class="cat-tile-label"><div><h3>Accessories</h3><span class="mono">8 styles</span></div><span class="cat-tile-arrow">→</span></div></div>
+      </div>
+    </div>
+  </section>
+  <section class="section" style="padding-top:0"><div class="wrap"><div class="section-head"><div><span class="eyebrow">// Moving fast</span><h2>Bestsellers</h2></div><span class="link-arrow" onclick="nav('shop')">Shop all</span></div><div class="product-grid" id="featuredGrid"></div></div></section>
+  <section class="section" style="padding-top:0"><div class="wrap"><div class="split"><div class="split-media"><img src="" alt="" onerror="this.remove()"></div><div class="split-text"><span class="eyebrow">// Lot 003</span><h2>Built heavy.<br>Made in LA.</h2><p>Every Krovex piece starts on a cutting table in downtown Los Angeles. We run small numbered lots, use heavyweight fabrics most brands skip, and we don't restock — when a lot is gone, the next one looks different.</p><button class="btn btn-ghost" onclick="nav('about')">Read the story</button></div></div></div></section>
+  <section class="section" style="padding-top:0"><div class="wrap"><div class="section-head"><div><span class="eyebrow">// Just dropped</span><h2>New Arrivals</h2></div><span class="link-arrow" onclick="nav('shop')">View all</span></div><div class="product-grid" id="newGrid"></div></div></section>
+  <section class="section-sm"><div class="wrap"><div class="props"><div class="prop"><span class="mono">01</span><h4>Heavyweight</h4><p>Fabrics from 240 to 480 GSM. Built to outlast trends.</p></div><div class="prop"><span class="mono">02</span><h4>Numbered Lots</h4><p>Small runs, never restocked the same. Yours is one of few.</p></div><div class="prop"><span class="mono">03</span><h4>Free Shipping</h4><p>On every US order over $150. Flat $8 under that.</p></div><div class="prop"><span class="mono">04</span><h4>Easy Returns</h4><p>30 days, no questions. Tags on, we've got you.</p></div></div></div></section>
+</div>
+
+<!-- ─── SHOP ─── -->
+<div id="pg-shop" class="page">
+  <section class="page-head"><div class="wrap"><div class="breadcrumb"><a onclick="nav('home')">Home</a> / <span>Shop</span></div><h1>The Drop</h1><p>All 32 pieces from Lot 003. Cut heavy, built in Los Angeles, and never restocked the same way twice.</p></div></section>
+  <div class="shop-layout"><div class="wrap">
+    <div class="shop-bar">
+      <div class="filters">
+        <button class="filter-chip active" data-cat="all" onclick="shopFilter('all')">All</button>
+        <button class="filter-chip" data-cat="hoodies" onclick="shopFilter('hoodies')">Hoodies</button>
+        <button class="filter-chip" data-cat="tees" onclick="shopFilter('tees')">Tees</button>
+        <button class="filter-chip" data-cat="shorts" onclick="shopFilter('shorts')">Shorts</button>
+        <button class="filter-chip" data-cat="accessories" onclick="shopFilter('accessories')">Accessories</button>
+      </div>
+      <div style="display:flex;align-items:center;gap:16px">
+        <span class="shop-count" id="shopCount"></span>
+        <select class="sort-select" id="sortSelect" onchange="shopSort(this.value)" aria-label="Sort">
+          <option value="featured">Sort: Featured</option>
+          <option value="new">Newest</option>
+          <option value="low">Price: Low to High</option>
+          <option value="high">Price: High to Low</option>
+        </select>
+      </div>
+    </div>
+    <div class="product-grid" id="shopGrid"></div>
+  </div></div>
+</div>
+
+<!-- ─── PRODUCT ─── -->
+<div id="pg-product" class="page">
+  <div class="pdp"><div class="wrap" id="pdpRoot"></div></div>
+  <section class="section" style="padding-top:0"><div class="wrap"><div class="section-head"><div><span class="eyebrow">// Pairs with</span><h2>You might also like</h2></div><span class="link-arrow" onclick="nav('shop')">Shop all</span></div><div class="product-grid" id="relatedGrid"></div></div></section>
+</div>
+
+<!-- ─── ABOUT ─── -->
+<div id="pg-about" class="page">
+  <section class="page-head"><div class="wrap"><div class="breadcrumb"><a onclick="nav('home')">Home</a> / <span>About</span></div><h1>Cut heavy.<br>Built in LA.</h1><p>Krovex started in a one-bedroom apartment in Echo Park with a heat press, a roll of navy fleece, and a refusal to make another flimsy tee.</p></div></section>
+  <section class="section"><div class="wrap"><div class="split"><div class="split-media"><img src="" alt="" onerror="this.remove()"></div><div class="split-text"><span class="eyebrow">// 2021 — The first lot</span><h2>It started with one hoodie.</h2><p>Our founder, Mateo Rivas, spent years working production for brands that cut corners on fabric weight to protect margins. Lot 001 was 40 hoodies, sewn from 480 GSM fleece, sold to friends and the people who follow them. They sold out in a weekend.</p><p>That was the whole thesis: make the heavy version of the thing, release it in a numbered run, and let the quality do the talking.</p></div></div></div></section>
+  <section class="section" style="padding-top:0"><div class="wrap"><div class="props"><div class="prop"><span class="mono">// Fabric</span><h4>We buy heavy</h4><p>Most of the line runs 240–480 GSM. It costs more and it lasts longer. That's the trade we'll always make.</p></div><div class="prop"><span class="mono">// Runs</span><h4>Numbered lots</h4><p>Each drop is a finite, numbered run. We don't restock a lot once it's gone — the next one moves on.</p></div><div class="prop"><span class="mono">// Place</span><h4>Made local</h4><p>Cut and sewn in downtown LA. Short supply chain, fair shop, no mystery factories.</p></div><div class="prop"><span class="mono">// People</span><h4>Built on trust</h4><p>No influencer budget. We grew on word of mouth and the people who actually wear the pieces.</p></div></div></div></section>
+  <section class="section" style="padding-top:0"><div class="wrap" style="max-width:760px"><span class="eyebrow">// What we're about</span><h2 class="display" style="font-size:clamp(1.8rem,5vw,2.8rem);margin:14px 0 22px">We'd rather make less, better.</h2><p class="muted" style="font-size:1.1rem;line-height:1.8;margin-bottom:18px">Fast fashion is built to be replaced. We build the opposite — pieces heavy enough to get handed down, designed around the city we're from. The overpass graphics, the coordinate prints, the lot numbers: it's all Los Angeles, pulled from the concrete and the freeways and the late-night drives.</p><p class="muted" style="font-size:1.1rem;line-height:1.8">If you own a Krovex piece, you own one of a few hundred. That's the point. Not exclusivity for its own sake — just the honest math of a small brand that refuses to flood the market.</p><button class="btn btn-blue btn-lg" onclick="nav('shop')" style="margin-top:30px">Shop the current lot</button></div></section>
+  <section class="section-sm"><div class="wrap"><div class="lookbook-grid"><div class="look tall"><div class="look-ph"></div><span class="look-tag">DTLA Studio</span></div><div class="look"><div class="look-ph"></div><span class="look-tag">Cut &amp; sew</span></div><div class="look"><div class="look-ph"></div><span class="look-tag">Lot 003</span></div></div></div></section>
+</div>
+
+<!-- ─── LOOKBOOK ─── -->
+<div id="pg-lookbook" class="page">
+  <section class="page-head"><div class="wrap"><div class="breadcrumb"><a onclick="nav('home')">Home</a> / <span>Lookbook</span></div><h1>Lot 003<br>on the street.</h1><p>Shot over two mornings across downtown, the LA River, and the overpasses off the 110. No studio. Just the city the line was built for.</p></div></section>
+  <section class="section-sm"><div class="wrap"><div class="lookbook-grid">
+    <div class="look tall"><div class="look-ph"></div><span class="look-tag">// 01 — Overpass Hoodie</span></div>
+    <div class="look"><div class="look-ph"></div><span class="look-tag">// 02 — Lot Tee</span></div>
+    <div class="look"><div class="look-ph"></div><span class="look-tag">// 03 — Coordinate Set</span></div>
+    <div class="look"><div class="look-ph"></div><span class="look-tag">// 04 — Crew</span></div>
+    <div class="look tall"><div class="look-ph"></div><span class="look-tag">// 05 — Utility Short</span></div>
+    <div class="look"><div class="look-ph"></div><span class="look-tag">// 06 — 480 GSM</span></div>
+    <div class="look"><div class="look-ph"></div><span class="look-tag">// 07 — Motion</span></div>
+    <div class="look tall"><div class="look-ph"></div><span class="look-tag">// 08 — Cuffed Beanie</span></div>
+    <div class="look"><div class="look-ph"></div><span class="look-tag">// 09 — Hardware</span></div>
+  </div></div></section>
+  <section class="section" style="padding-top:0"><div class="wrap" style="text-align:center"><span class="eyebrow">// The pieces are live</span><h2 class="display" style="font-size:clamp(1.8rem,5vw,2.8rem);margin:14px 0 26px">Everything here is in the drop.</h2><button class="btn btn-blue btn-lg" onclick="nav('shop')">Shop Lot 003</button></div></section>
+</div>
+
+<!-- ─── BLOG ─── -->
+<div id="pg-blog" class="page">
+  <section class="page-head"><div class="wrap"><div class="breadcrumb"><a onclick="nav('home')">Home</a> / <span>Journal</span></div><h1>The Journal</h1><p>Notes from the studio. Fabric, process, and what it takes to run a numbered-lot brand out of downtown LA.</p></div></section>
+  <section class="section-sm"><div class="wrap"><div class="blog-list">
+    <a class="post-card" onclick="document.getElementById('post-gsm').scrollIntoView({behavior:'smooth'})">
+      <div class="post-media"><img src="" alt="" onerror="this.remove()"></div>
+      <div class="post-body"><div class="post-meta"><span>Fabric</span><span class="sep">/</span><span>May 14, 2025</span></div><h3>What GSM actually means, and why we won't go below 240</h3><p>Everyone throws the word "heavyweight" around. Almost nobody puts a number on it. Here's the number, what it costs us, and why your hoodie outlasts the hype.</p><span class="mono" style="font-size:.66rem;color:var(--ink-faint)">Mateo Rivas — Founder</span></div>
+    </a>
+    <a class="post-card" onclick="document.getElementById('post-lots').scrollIntoView({behavior:'smooth'})">
+      <div class="post-media"><img src="" alt="" onerror="this.remove()"></div>
+      <div class="post-body"><div class="post-meta"><span>Process</span><span class="sep">/</span><span>Apr 2, 2025</span></div><h3>Why we number every lot and never restock the same one</h3><p>The lot system isn't a marketing gimmick. It's the only way a four-person brand can buy good fabric, pay a fair shop, and still sleep at night.</p><span class="mono" style="font-size:.66rem;color:var(--ink-faint)">Mateo Rivas — Founder</span></div>
+    </a>
+  </div></div></section>
+  <article class="article" id="post-gsm">
+    <span class="eyebrow">// Fabric — May 14, 2025</span>
+    <h1 class="display" style="font-size:clamp(2rem,6vw,3.2rem);line-height:1;margin:14px 0 28px">What GSM actually means, and why we won't go below 240</h1>
+    <img class="hero-img" src="" alt="" onerror="this.remove()">
+    <p class="lead">GSM stands for grams per square meter. It's the single most honest number on a garment, and it's the one most brands quietly leave off the label.</p>
+    <p>Here's the short version. A square meter of fabric is weighed. The heavier it is, the denser the knit, the more cotton you're actually paying for. A typical fast-fashion tee runs around 140 to 160 GSM. It feels light in the store and see-through by the third wash. A serious heavyweight tee starts at 220 and climbs from there. Our standard tee is 240. Our hoodies run 480.</p>
+    <blockquote>Light fabric is cheaper to buy, cheaper to ship, and quicker to wear out. That's three reasons to use it and none of them are about you.</blockquote>
+    <h2>Why the number costs us money</h2>
+    <p>Heavier fabric means more cotton per piece, higher freight weight, and slower sewing because the machines and the people both have to work harder through a thick seam. On a 480 GSM hoodie, our blank cost before a single print is more than double what a mall brand pays for a finished one. We make that trade on purpose. It's the whole reason the brand exists.</p>
+    <h2>How to feel it yourself</h2>
+    <p>Hold a garment up to a window. If you can read text through it, it's thin. Bunch the cuff in your fist and let go. Heavy fabric holds a little structure and falls back slowly. Thin fabric collapses flat. You don't need a scale to tell the difference once you've felt the real thing.</p>
+    <p>That's the standard every Krovex piece is held to before it ever gets a lot number. If it doesn't pass the window test, it doesn't ship.</p>
+    <p style="margin-top:34px"><button class="btn btn-blue" onclick="nav('shop')">Feel the difference — shop the drop</button></p>
+  </article>
+  <article class="article" id="post-lots" style="border-top:1px solid var(--line)">
+    <span class="eyebrow">// Process — Apr 2, 2025</span>
+    <h1 class="display" style="font-size:clamp(2rem,6vw,3.2rem);line-height:1;margin:14px 0 28px">Why we number every lot and never restock the same one</h1>
+    <img class="hero-img" src="" alt="" onerror="this.remove()">
+    <p class="lead">Every Krovex release is a finite, numbered run. Lot 001 was 40 hoodies. Lot 003 is live right now. When a lot sells out, that exact version is done. We move to the next.</p>
+    <p>People assume it's a scarcity play to drive urgency. It isn't, or at least that's not where it started. It started as the only honest way for a tiny brand to operate.</p>
+    <h2>The math of a small brand</h2>
+    <p>To buy genuinely good fabric, you commit to a minimum order. To pay a downtown cut-and-sew shop fairly, you commit to a run they can schedule. Those two commitments define a batch. We'd rather tell you exactly how big that batch is than pretend we have infinite stock in a warehouse we don't own.</p>
+    <blockquote>A numbered lot is just us being honest about how many we made.</blockquote>
+    <h2>Why we don't re-run a lot</h2>
+    <p>Fabric dye runs shift between orders. A blue from one mill batch is never quite the same as the next. If we restocked "the same" hoodie, it wouldn't actually be the same, and we'd be lying to the people who bought the first run. So when a lot is gone, it's gone. The next drop gets a new number, an honest new spec, and its own identity.</p>
+    <h2>What that means if you own one</h2>
+    <p>If you've got a Lot 003 piece, you own one of a few hundred made in that exact spec, in that exact color, and there will never be more. That's not manufactured hype. It's just the real shape of how the thing was made.</p>
+    <p style="margin-top:34px"><button class="btn btn-blue" onclick="nav('shop')">See what's in Lot 003</button></p>
+  </article>
+</div>
+
+<!-- ─── FAQ ─── -->
+<div id="pg-faq" class="page">
+  <section class="page-head"><div class="wrap"><div class="breadcrumb"><a onclick="nav('home')">Home</a> / <span>FAQ</span></div><h1>Questions,<br>answered.</h1><p>The stuff people ask most. If yours isn't here, hit the <a onclick="nav('contact')" style="color:var(--blue-bri);cursor:pointer">contact page</a> and a human will reply.</p></div></section>
+  <section class="section-sm"><div class="wrap"><div class="faq-list">
+    <div class="faq-item"><button class="faq-q"><h3>How do your sizes run?</h3><span class="faq-icon"></span></button><div class="faq-a"><div class="faq-a-inner">Our cuts run true to size with a slightly boxed, streetwear fit through the body. The heavyweight fabric means there's almost no shrink after washing. If you're between sizes or want a more fitted look, size down one. For a full chart with chest, length, and sleeve measurements, check the <a onclick="nav('size-guide')" style="color:var(--blue-bri);cursor:pointer">size guide</a>.</div></div></div>
+    <div class="faq-item"><button class="faq-q"><h3>How long does shipping take?</h3><span class="faq-icon"></span></button><div class="faq-a"><div class="faq-a-inner">Orders ship from downtown Los Angeles within 1–2 business days. Standard US delivery lands in 3–5 business days, Express in 1–2. Orders over $150 ship free. Full breakdown on the <a onclick="nav('shipping')" style="color:var(--blue-bri);cursor:pointer">shipping &amp; returns page</a>.</div></div></div>
+    <div class="faq-item"><button class="faq-q"><h3>What's a "lot," and will you restock it?</h3><span class="faq-icon"></span></button><div class="faq-a"><div class="faq-a-inner">Every release is a finite, numbered run. The current site is Lot 003. Once a piece in a lot sells out, that exact version is done — we don't re-run the same lot, because dye batches shift and we'd rather not pretend two drops are identical. The next lot gets its own number and spec.</div></div></div>
+    <div class="faq-item"><button class="faq-q"><h3>What's your return policy?</h3><span class="faq-icon"></span></button><div class="faq-a"><div class="faq-a-inner">Unworn, unwashed pieces with tags attached can be returned within 30 days for a full refund or exchange. We cover the return label on exchanges. Final-sale and last-piece lot items are noted on the product page. Start a return from the <a onclick="nav('contact')" style="color:var(--blue-bri);cursor:pointer">contact page</a> with your order number.</div></div></div>
+    <div class="faq-item"><button class="faq-q"><h3>How should I wash my Krovex pieces?</h3><span class="faq-icon"></span></button><div class="faq-a"><div class="faq-a-inner">Cold wash inside out, hang dry, and your piece will outlive most of your closet. The heavyweight fabric is built to hold shape, but high heat in the dryer is the one thing that breaks down any good cotton over time. Skip the dryer and skip the bleach.</div></div></div>
+    <div class="faq-item"><button class="faq-q"><h3>Do you ship internationally?</h3><span class="faq-icon"></span></button><div class="faq-a"><div class="faq-a-inner">Right now we ship across the United States, including Alaska, Hawaii, and APO/FPO addresses. International shipping is coming as we scale up the next few lots. Drop your email in the signup below and you'll be first to know when your country goes live.</div></div></div>
+  </div></div></section>
+</div>
+
+<!-- ─── SIZE GUIDE ─── -->
+<div id="pg-size-guide" class="page">
+  <section class="page-head"><div class="wrap"><div class="breadcrumb"><a onclick="nav('home')">Home</a> / <span>Size Guide</span></div><h1>Find your fit.</h1><p>All measurements in inches, taken flat across the garment. Our cuts run true to size with a boxed streetwear fit. Between sizes? Size down for fitted, stay put for relaxed.</p></div></section>
+  <section class="section-sm"><div class="wrap" style="max-width:880px">
+    <div class="size-tabs">
+      <button class="filter-chip active" data-sizetab="tops" onclick="sizeTab('tops')">Tops</button>
+      <button class="filter-chip" data-sizetab="bottoms" onclick="sizeTab('bottoms')">Bottoms</button>
+      <button class="filter-chip" data-sizetab="acc" onclick="sizeTab('acc')">Accessories</button>
+    </div>
+    <div id="sz-tops"><div class="size-table-wrap"><table class="size-table"><thead><tr><th>Size</th><th>Chest</th><th>Length</th><th>Sleeve</th><th>US</th></tr></thead><tbody><tr><td>XS</td><td>40"</td><td>27"</td><td>24"</td><td>0–2</td></tr><tr><td>S</td><td>42"</td><td>28"</td><td>24.5"</td><td>4–6</td></tr><tr><td>M</td><td>44"</td><td>29"</td><td>25"</td><td>8–10</td></tr><tr><td>L</td><td>46"</td><td>30"</td><td>25.5"</td><td>12–14</td></tr><tr><td>XL</td><td>48"</td><td>31"</td><td>26"</td><td>16–18</td></tr><tr><td>XXL</td><td>50"</td><td>32"</td><td>26.5"</td><td>20–22</td></tr></tbody></table></div></div>
+    <div id="sz-bottoms" style="display:none"><div class="size-table-wrap"><table class="size-table"><thead><tr><th>Size</th><th>Waist</th><th>Hip</th><th>Inseam</th><th>US</th></tr></thead><tbody><tr><td>XS</td><td>28"</td><td>38"</td><td>8"</td><td>28</td></tr><tr><td>S</td><td>30"</td><td>40"</td><td>8.5"</td><td>30</td></tr><tr><td>M</td><td>32"</td><td>42"</td><td>9"</td><td>32</td></tr><tr><td>L</td><td>34"</td><td>44"</td><td>9.5"</td><td>34</td></tr><tr><td>XL</td><td>36"</td><td>46"</td><td>10"</td><td>36</td></tr><tr><td>XXL</td><td>38"</td><td>48"</td><td>10.5"</td><td>38</td></tr></tbody></table></div></div>
+    <div id="sz-acc" style="display:none"><div class="size-table-wrap"><table class="size-table"><thead><tr><th>Item</th><th>One Size Fits</th><th>Dimensions</th><th>Adjustable</th></tr></thead><tbody><tr><td>Beanie</td><td>21"–24" head</td><td>8" cuffed height</td><td>Stretch knit</td></tr><tr><td>Cap</td><td>21"–23.5" head</td><td>Mid-profile, 6-panel</td><td>Snapback</td></tr><tr><td>Tote</td><td>—</td><td>15" × 16" × 4"</td><td>11" handle drop</td></tr><tr><td>Socks</td><td>US 7–12</td><td>Crew height</td><td>Ribbed cuff</td></tr><tr><td>Belt</td><td>30"–40" waist</td><td>1.5" web width</td><td>Roller buckle</td></tr></tbody></table></div></div>
+    <div class="size-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg><p><strong style="color:var(--ink)">How to measure:</strong> Lay a similar garment flat and measure across. Chest is pit-to-pit doubled. Length runs from the highest shoulder point straight down. Still unsure? Message us on the contact page and we'll call it for you.</p></div>
+  </div></section>
+</div>
+
+<!-- ─── CONTACT ─── -->
+<div id="pg-contact" class="page">
+  <section class="page-head"><div class="wrap"><div class="breadcrumb"><a onclick="nav('home')">Home</a> / <span>Contact</span></div><h1>Talk to us.</h1><p>Order questions, returns, wholesale, or just want to say the fabric slaps. A real person reads every message and replies within one business day.</p></div></section>
+  <section class="section-sm"><div class="wrap"><div class="contact-grid">
+    <div class="contact-info">
+      <h3>Reach us direct</h3>
+      <div class="contact-block"><span class="mono">// Email</span><a href="mailto:hey@krovex.com">hey@krovex.com</a></div>
+      <div class="contact-block"><span class="mono">// Returns &amp; orders</span><a href="mailto:orders@krovex.com">orders@krovex.com</a></div>
+      <div class="contact-block"><span class="mono">// Wholesale &amp; press</span><a href="mailto:wholesale@krovex.com">wholesale@krovex.com</a></div>
+      <div class="contact-block"><span class="mono">// Studio</span><p>Downtown Los Angeles<br>Open by appointment, Mon–Fri</p></div>
+      <div class="contact-block"><span class="mono">// Hours</span><p>Mon–Fri, 9am–5pm PT<br>We answer DMs faster than email, honestly</p></div>
+    </div>
+    <div>
+      <form id="contactForm" novalidate>
+        <div id="contactOk" class="form-ok">Got it — your message is in. We'll reply within one business day.</div>
+        <div class="form-row"><div class="field"><label for="cName">Name</label><input type="text" id="cName" placeholder="Your name" required></div><div class="field"><label for="cEmail">Email</label><input type="email" id="cEmail" placeholder="you@email.com" required></div></div>
+        <div class="field"><label for="cTopic">Topic</label><select id="cTopic"><option>Order help</option><option>Returns &amp; exchanges</option><option>Sizing question</option><option>Wholesale</option><option>Press</option><option>Something else</option></select></div>
+        <div class="field"><label for="cOrder">Order number (optional)</label><input type="text" id="cOrder" placeholder="KVX-00000"></div>
+        <div class="field"><label for="cMsg">Message</label><textarea id="cMsg" placeholder="What's up?" required></textarea></div>
+        <button type="submit" class="btn btn-blue btn-lg btn-block">Send message</button>
+      </form>
+    </div>
+  </div></div></section>
+</div>
+
+<!-- ─── SHIPPING ─── -->
+<div id="pg-shipping" class="page">
+  <section class="page-head"><div class="wrap"><div class="breadcrumb"><a onclick="nav('home')">Home</a> / <span>Shipping &amp; Returns</span></div><h1>Shipping<br>&amp; returns.</h1><p>Straight answers, no fine-print games. Everything ships from our downtown LA studio, packed by the same people who made it.</p></div></section>
+  <div class="wrap"><div class="policy">
+    <div class="policy-toc"><span class="mono">// On this page</span><ul><li><a href="#sr-rates">Shipping rates &amp; times</a></li><li><a href="#sr-proc">Processing &amp; tracking</a></li><li><a href="#sr-ret">Returns &amp; exchanges</a></li><li><a href="#sr-how">How to start a return</a></li><li><a href="#sr-dmg">Damaged or wrong items</a></li></ul></div>
+    <h2 id="sr-rates">Shipping rates &amp; times</h2>
+    <p>We ship across the United States, including Alaska, Hawaii, and APO/FPO addresses. Rates are flat and calculated at checkout.</p>
+    <div class="ship-table"><div class="ship-cell"><span class="mono">// Standard</span><h4>$6</h4><p>3–5 business days. Free on orders over $150.</p></div><div class="ship-cell"><span class="mono">// Express</span><h4>$18</h4><p>1–2 business days. Order by 11am PT to ship same day.</p></div><div class="ship-cell"><span class="mono">// Local LA</span><h4>Free</h4><p>Pickup at the DTLA studio, by appointment.</p></div></div>
+    <p>Orders over $150 automatically ship free via Standard. The discount applies at checkout, no code needed.</p>
+    <h2 id="sr-proc">Processing &amp; tracking</h2>
+    <p>Orders are packed and shipped within 1–2 business days. You'll get a confirmation email the moment your order is placed and a tracking email as soon as the label is scanned.</p>
+    <h2 id="sr-ret">Returns &amp; exchanges</h2>
+    <p>Unworn, unwashed items with tags still attached can be returned or exchanged within 30 days of delivery.</p>
+    <ul class="dash"><li>Exchanges ship back to you free — we cover the return label.</li><li>Refunds go to your original payment method within 5–7 business days.</li><li>Final-sale and last-piece lot items are marked on the product page and cannot be returned.</li></ul>
+    <h2 id="sr-how">How to start a return</h2>
+    <p>Head to the <a onclick="nav('contact')" style="color:var(--blue-bri);cursor:pointer">contact page</a>, pick "Returns &amp; exchanges," and include your order number. We'll email a prepaid label within one business day.</p>
+    <h2 id="sr-dmg">Damaged or wrong items</h2>
+    <p>If something showed up flawed or we sent the wrong piece, email <a href="mailto:orders@krovex.com" style="color:var(--blue-bri)">orders@krovex.com</a> with your order number and a photo within 7 days of delivery and we'll overnight a replacement at no cost.</p>
+    <p style="margin-top:36px"><button class="btn btn-blue" onclick="nav('shop')">Back to the shop</button></p>
+  </div></div>
+</div>
+
+<!-- ═══ NEWSLETTER (always visible) ═══ -->
+<section class="newsletter section">
+  <div class="wrap">
+    <div><span class="eyebrow">// Get on the list</span><h2 style="margin-top:14px">First access to<br>every drop.</h2><p>Subscribers get early access to new lots, restock alerts, and members-only colorways before they hit the public shop.</p></div>
+    <div>
+      <form class="news-form" id="newsForm">
+        <input type="email" placeholder="your@email.com" required aria-label="Email address">
+        <button type="submit" class="btn btn-blue">Subscribe</button>
+      </form>
+      <p class="news-ok" id="newsOk">✓ You're on the list. Watch your inbox for Lot 004.</p>
+      <p class="news-fine">No spam. Unsubscribe anytime. We never sell your data.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="brand" onclick="nav('home')">Krovex<span class="dot"></span></span>
+        <p>Hand-built streetwear from Los Angeles. Released in numbered lots, never restocked the same way twice.</p>
+        <div class="socials" style="margin-top:20px">
+          <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="https://tiktok.com" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 3c.3 2.1 1.5 3.6 3.5 4v2.6c-1.3.1-2.5-.3-3.5-1v6.1c0 3-2.4 5.3-5.3 5.3S5.4 18.7 5.4 15.8s2.4-5.3 5.3-5.3c.3 0 .6 0 .9.1v2.8c-.3-.1-.6-.2-.9-.2-1.4 0-2.5 1.1-2.5 2.6s1.1 2.6 2.5 2.6 2.5-1.1 2.5-2.6V3H16Z"/></svg></a>
+          <a href="https://x.com" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 3h3l-7 8 8.2 10h-6.4l-5-6.1L7 21H4l7.5-8.6L3.6 3H10l4.5 5.6L17.5 3Zm-1 16h1.7L8 4.8H6.2L16.5 19Z"/></svg></a>
+          <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 22.4 12 31 31 0 0 0 22 8.2ZM10 15V9l5.2 3L10 15Z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col"><h4>Shop</h4><ul><li><a onclick="nav('shop',{cat:'hoodies'})">Hoodies</a></li><li><a onclick="nav('shop',{cat:'tees'})">Tees</a></li><li><a onclick="nav('shop',{cat:'shorts'})">Shorts</a></li><li><a onclick="nav('shop',{cat:'accessories'})">Accessories</a></li><li><a onclick="nav('shop')">View all</a></li></ul></div>
+      <div class="footer-col"><h4>Info</h4><ul><li><a onclick="nav('about')">About</a></li><li><a onclick="nav('lookbook')">Lookbook</a></li><li><a onclick="nav('blog')">Journal</a></li><li><a onclick="nav('size-guide')">Size guide</a></li></ul></div>
+      <div class="footer-col"><h4>Support</h4><ul><li><a onclick="nav('contact')">Contact</a></li><li><a onclick="nav('faq')">FAQ</a></li><li><a onclick="nav('shipping')">Shipping &amp; returns</a></li><li><a onclick="nav('size-guide')">Fit &amp; sizing</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Krovex Apparel · Los Angeles, CA</p>
+      <div class="pay-icons"><span>Visa</span><span>Mastercard</span><span>Amex</span><span>PayPal</span><span>Apple Pay</span></div>
+    </div>
+  </div>
+</footer>
+
+<!-- PayPal SDK — sandbox. Swap client-id=test for your live PayPal client ID to accept real payments. -->
+<script src="https://www.paypal.com/sdk/js?client-id=test&currency=USD&components=buttons" onload="window.dispatchEvent(new Event('paypal-ready'))" onerror="console.warn('PayPal SDK unavailable')"></script>
+<script>
+/* ============================================================
+   KROVEX — ALL JAVASCRIPT
+   1. Products catalog  2. Cart (localStorage)  3. Router
+   4. Chrome wiring  5. Product card  6. Page renderers
+   ============================================================ */
+
+/* ── 1. PRODUCTS ── */
+const PRODUCTS=[
+  {id:"hd-01",name:"Nightshift Heavyweight Hoodie",category:"hoodies",price:118,compareAt:140,sku:"KVX-HD-001",drop:"003",badge:"Bestseller",colors:["Navy","Black","Bone"],sizes:["XS","S","M","L","XL","XXL"],images:["",""],blurb:"480 GSM brushed-back fleece with a boxed fit and double-layer hood. The one you reach for when it drops below sixty in the city.",details:["480 GSM cotton fleece, brushed interior","Boxed, slightly cropped fit","Ribbed cuffs and hem","Screen-printed back graphic","Made in Los Angeles"]},
+  {id:"hd-02",name:"Grid System Zip Hoodie",category:"hoodies",price:132,compareAt:null,sku:"KVX-HD-002",drop:"003",badge:"New",colors:["Navy","Slate"],sizes:["S","M","L","XL"],images:["",""],blurb:"Full-zip with a tonal grid embroidery across the chest and YKK hardware. Mid-weight, built for layering.",details:["380 GSM loopback cotton","Custom YKK zip pull","Tonal grid chest embroidery","Split kangaroo pockets","Relaxed fit"]},
+  {id:"hd-03",name:"Static Pullover Hoodie",category:"hoodies",price:108,compareAt:null,sku:"KVX-HD-003",drop:"002",badge:null,colors:["Bone","Navy"],sizes:["XS","S","M","L","XL"],images:["",""],blurb:"Garment-dyed pullover with a faded static print on the sleeve. Each piece washes slightly different.",details:["340 GSM garment-dyed fleece","Faded sleeve print","Vintage soft hand-feel","Mid fit","Pre-shrunk"]},
+  {id:"hd-04",name:"Overpass Boxy Hoodie",category:"hoodies",price:124,compareAt:null,sku:"KVX-HD-004",drop:"003",badge:"New",colors:["Black","Navy"],sizes:["S","M","L","XL","XXL"],images:["",""],blurb:"Wide-body silhouette with dropped shoulders and a heavyweight feel. Inspired by the concrete arteries of the 110.",details:["460 GSM heavy fleece","Dropped shoulder, boxy cut","Embroidered hem tag","Reinforced hood seams","Unisex sizing"]},
+  {id:"hd-05",name:"Frequency Hoodie",category:"hoodies",price:116,compareAt:130,sku:"KVX-HD-005",drop:"002",badge:null,colors:["Slate","Bone"],sizes:["XS","S","M","L"],images:["",""],blurb:"Clean pullover carrying a small chest mark and a bold spine graphic down the back.",details:["400 GSM cotton blend","Spine back graphic","Ribbed side panels","Mid-weight","Slim-relaxed fit"]},
+  {id:"hd-06",name:"Service Layer Hoodie",category:"hoodies",price:128,compareAt:null,sku:"KVX-HD-006",drop:"001",badge:null,colors:["Navy","Black"],sizes:["M","L","XL","XXL"],images:["",""],blurb:"Utility-leaning hoodie with a zip chest pocket and matte tonal branding. Quietly technical.",details:["420 GSM fleece","Zip chest utility pocket","Matte tonal print","Adjustable drawcord","Relaxed fit"]},
+  {id:"hd-07",name:"Afterhours Hoodie",category:"hoodies",price:112,compareAt:null,sku:"KVX-HD-007",drop:"002",badge:null,colors:["Black","Slate"],sizes:["XS","S","M","L","XL"],images:["",""],blurb:"Midnight-toned pullover with reflective stitching that catches headlights. Built for the late shift.",details:["390 GSM fleece","Reflective stitch detailing","Brushed interior","Mid fit","Tonal woven label"]},
+  {id:"hd-08",name:"Baseline Cropped Hoodie",category:"hoodies",price:98,compareAt:null,sku:"KVX-HD-008",drop:"003",badge:"New",colors:["Bone","Navy"],sizes:["XS","S","M","L"],images:["",""],blurb:"Cropped boxy hoodie with a raw-cut hem and minimal chest mark. Layer it over anything.",details:["360 GSM fleece","Raw-cut cropped hem","Minimal chest embroidery","Boxy fit","Pre-washed"]},
+  {id:"te-01",name:"Lot 003 Boxy Tee",category:"tees",price:52,compareAt:null,sku:"KVX-TE-001",drop:"003",badge:"Bestseller",colors:["Bone","Navy","Black"],sizes:["XS","S","M","L","XL","XXL"],images:["",""],blurb:"240 GSM boxy tee with a back lot-number print. The foundation piece of the whole line.",details:["240 GSM combed cotton","Boxed fit, dropped shoulder","Back lot-number print","Ribbed collar","Pre-shrunk"]},
+  {id:"te-02",name:"Coordinate Tee",category:"tees",price:48,compareAt:null,sku:"KVX-TE-002",drop:"003",badge:"New",colors:["Navy","Bone"],sizes:["S","M","L","XL"],images:["",""],blurb:"Mid-weight tee printed with the LA coordinates that started the brand. 34.0522° N.",details:["220 GSM cotton","Coordinate chest print","Regular fit","Tonal neck label","Screen printed in LA"]},
+  {id:"te-03",name:"Static Pocket Tee",category:"tees",price:46,compareAt:58,sku:"KVX-TE-003",drop:"002",badge:null,colors:["Slate","Black"],sizes:["XS","S","M","L","XL"],images:["",""],blurb:"Garment-dyed pocket tee with a faded static graphic. Everyday softness.",details:["230 GSM garment-dyed cotton","Chest pocket","Faded static print","Relaxed fit","Soft hand-feel"]},
+  {id:"te-04",name:"Spine Long Sleeve",category:"tees",price:64,compareAt:null,sku:"KVX-TE-004",drop:"003",badge:"New",colors:["Black","Navy"],sizes:["S","M","L","XL","XXL"],images:["",""],blurb:"Long-sleeve with a vertical spine print running the length of the back and a cuffed sleeve hit.",details:["240 GSM cotton","Spine back print","Sleeve cuff graphic","Regular fit","Ribbed cuffs"]},
+  {id:"te-05",name:"Signal Tee",category:"tees",price:44,compareAt:null,sku:"KVX-TE-005",drop:"001",badge:null,colors:["Bone","Slate"],sizes:["XS","S","M","L","XL"],images:["",""],blurb:"Clean essential tee with a small signal-bars mark at the chest. Minimal by design.",details:["210 GSM cotton","Small chest mark","Regular fit","Double-stitched hem","Everyday weight"]},
+  {id:"te-06",name:"Overpass Graphic Tee",category:"tees",price:54,compareAt:null,sku:"KVX-TE-006",drop:"002",badge:"Bestseller",colors:["Navy","Black"],sizes:["S","M","L","XL","XXL"],images:["",""],blurb:"Heavyweight tee with a full-front overpass illustration pulled from the 110 interchange.",details:["250 GSM heavy cotton","Full-front print","Boxed fit","Dropped shoulder","Pre-shrunk"]},
+  {id:"te-07",name:"Frequency Ringer Tee",category:"tees",price:50,compareAt:null,sku:"KVX-TE-007",drop:"002",badge:null,colors:["Bone","Navy"],sizes:["XS","S","M","L","XL"],images:["",""],blurb:"Retro ringer tee with electric-blue collar and cuff trim. A nod to the dial-tone era.",details:["230 GSM cotton","Contrast ringer trim","Regular fit","Chest frequency mark","Ribbed collar"]},
+  {id:"te-08",name:"Baseline Tee 3-Pack",category:"tees",price:120,compareAt:156,sku:"KVX-TE-008",drop:"003",badge:"Bestseller",colors:["Mixed"],sizes:["XS","S","M","L","XL","XXL"],images:["",""],blurb:"Three blank Baseline tees — one navy, one bone, one black. The starter kit.",details:["240 GSM combed cotton","Set of three: navy / bone / black","Boxed fit","Tonal neck labels","Best value"]},
+  {id:"sh-01",name:"Service Cargo Shorts",category:"shorts",price:88,compareAt:null,sku:"KVX-SH-001",drop:"003",badge:"New",colors:["Navy","Black"],sizes:["28","30","32","34","36"],images:["",""],blurb:"Utility cargo short with bellow pockets and a snap-tab hem. Built from a stiff cotton ripstop.",details:["Cotton ripstop","Bellow cargo pockets","Snap-tab hem","9\" inseam","Relaxed fit"]},
+  {id:"sh-02",name:"Baseline Sweat Shorts",category:"shorts",price:62,compareAt:null,sku:"KVX-SH-002",drop:"003",badge:"Bestseller",colors:["Navy","Slate","Bone"],sizes:["XS","S","M","L","XL"],images:["",""],blurb:"Matching fleece short to the Baseline hoodie. 380 GSM with an embroidered hit at the hem.",details:["380 GSM cotton fleece","Embroidered hem mark","Elastic drawcord waist","7\" inseam","Relaxed fit"]},
+  {id:"sh-03",name:"Grid Nylon Short",category:"shorts",price:74,compareAt:null,sku:"KVX-SH-003",drop:"002",badge:null,colors:["Black","Navy"],sizes:["S","M","L","XL"],images:["",""],blurb:"Lightweight nylon short with a mesh liner and a zip back pocket. Made to move.",details:["Recycled nylon shell","Mesh liner","Zip back pocket","Elastic waist","Quick-dry"]},
+  {id:"sh-04",name:"Overpass Denim Short",category:"shorts",price:92,compareAt:110,sku:"KVX-SH-004",drop:"001",badge:null,colors:["Indigo"],sizes:["28","30","32","34","36"],images:["",""],blurb:"Rigid indigo denim short with a raw hem and tonal hardware. Breaks in over time.",details:["12 oz rigid denim","Raw cut hem","Tonal hardware","Relaxed fit","Selvedge detail"]},
+  {id:"sh-05",name:"Frequency Mesh Short",category:"shorts",price:58,compareAt:null,sku:"KVX-SH-005",drop:"002",badge:null,colors:["Navy","Bone"],sizes:["XS","S","M","L","XL"],images:["",""],blurb:"Breathable mesh basketball short with electric-blue side taping and a frequency hem mark.",details:["Poly mesh","Side tape detail","Frequency hem print","Elastic waist","9\" inseam"]},
+  {id:"sh-06",name:"Service Belted Short",category:"shorts",price:96,compareAt:null,sku:"KVX-SH-006",drop:"003",badge:"New",colors:["Slate","Navy"],sizes:["28","30","32","34"],images:["",""],blurb:"Tailored utility short with an integrated webbing belt and a clean break. Smart-casual leaning.",details:["Stretch cotton twill","Integrated webbing belt","Slant pockets","8\" inseam","Tailored fit"]},
+  {id:"sh-07",name:"Static Lounge Short",category:"shorts",price:54,compareAt:null,sku:"KVX-SH-007",drop:"002",badge:null,colors:["Bone","Slate"],sizes:["XS","S","M","L","XL"],images:["",""],blurb:"Soft garment-dyed lounge short with a faded static print. The off-duty pick.",details:["340 GSM garment-dyed fleece","Faded static print","Drawcord waist","6\" inseam","Relaxed fit"]},
+  {id:"sh-08",name:"Overpass Cargo Long Short",category:"shorts",price:98,compareAt:null,sku:"KVX-SH-008",drop:"003",badge:"New",colors:["Navy","Black"],sizes:["28","30","32","34","36"],images:["",""],blurb:"Longline cargo hitting just below the knee. Six pockets, heavy stitch, full utility.",details:["Cotton canvas","Six-pocket utility","Below-knee length","Reinforced stitching","Relaxed fit"]},
+  {id:"ac-01",name:"Lot 003 Beanie",category:"accessories",price:34,compareAt:null,sku:"KVX-AC-001",drop:"003",badge:"Bestseller",colors:["Navy","Black","Bone"],sizes:["One Size"],images:["",""],blurb:"Ribbed cuffed beanie with a woven lot-number tab. Tight knit, warm, everyday.",details:["100% acrylic rib knit","Woven lot tab","Cuffed fit","One size","Unisex"]},
+  {id:"ac-02",name:"Coordinate Dad Cap",category:"accessories",price:42,compareAt:null,sku:"KVX-AC-002",drop:"003",badge:"New",colors:["Navy","Bone"],sizes:["One Size"],images:["",""],blurb:"Unstructured six-panel cap with the LA coordinate embroidered low on the front.",details:["Brushed cotton twill","Coordinate embroidery","Adjustable strap-back","Unstructured","One size"]},
+  {id:"ac-03",name:"Service Crossbody Bag",category:"accessories",price:68,compareAt:82,sku:"KVX-AC-003",drop:"002",badge:null,colors:["Black","Navy"],sizes:["One Size"],images:["",""],blurb:"Water-resistant nylon crossbody with a magnetic buckle and a hidden back pocket.",details:["Water-resistant nylon","Magnetic quick-buckle","Hidden back pocket","Adjustable strap","Tonal hardware"]},
+  {id:"ac-04",name:"Frequency Socks 2-Pack",category:"accessories",price:22,compareAt:null,sku:"KVX-AC-004",drop:"003",badge:null,colors:["Navy"],sizes:["One Size"],images:["",""],blurb:"Ribbed crew socks with electric-blue frequency stripes. Two pairs, cushioned sole.",details:["Combed cotton blend","Cushioned sole","Frequency stripe","Set of two","One size 8-12"]},
+  {id:"ac-05",name:"Grid Tote Bag",category:"accessories",price:38,compareAt:null,sku:"KVX-AC-005",drop:"002",badge:null,colors:["Bone","Navy"],sizes:["One Size"],images:["",""],blurb:"Heavy canvas tote with a screen-printed grid system and reinforced straps.",details:["16 oz cotton canvas","Screen-printed grid","Reinforced straps","Interior pocket","18 x 15 in"]},
+  {id:"ac-06",name:"Overpass Enamel Pin Set",category:"accessories",price:18,compareAt:null,sku:"KVX-AC-006",drop:"001",badge:null,colors:["Multi"],sizes:["One Size"],images:["",""],blurb:"Set of three hard-enamel pins: overpass, signal bars, and lot tag. Rubber backs.",details:["Hard enamel","Set of three","Rubber clutch backs","Collectible card included","Navy + electric blue"]},
+  {id:"ac-07",name:"Service Web Belt",category:"accessories",price:28,compareAt:null,sku:"KVX-AC-007",drop:"002",badge:null,colors:["Navy","Black"],sizes:["One Size"],images:["",""],blurb:"Webbing belt with a matte-black quick-release buckle. Trim to fit any waist.",details:["Nylon webbing","Quick-release buckle","Trim-to-fit","Tonal branding","One size"]},
+  {id:"ac-08",name:"Static Knit Scarf",category:"accessories",price:46,compareAt:null,sku:"KVX-AC-008",drop:"003",badge:"New",colors:["Slate","Navy"],sizes:["One Size"],images:["",""],blurb:"Chunky ribbed knit scarf in a static-fade colorway. Long enough to double-wrap.",details:["Acrylic-wool blend","Static-fade knit","Double-wrap length","Fringed ends","Unisex"]}
+];
+const CATEGORY_LABELS={hoodies:"Hoodies",tees:"Tees",shorts:"Shorts",accessories:"Accessories"};
+function getProduct(id){return PRODUCTS.find(p=>p.id===id)}
+function productsByCategory(cat){return cat==="all"?PRODUCTS:PRODUCTS.filter(p=>p.category===cat)}
+
+/* ── 2. CART ── */
+const KVX={
+  CART_KEY:"kvx_cart_v1",FREE_SHIP:150,
+  money(n){"use strict";return"$"+Number(n).toFixed(2)},
+  getCart(){try{return JSON.parse(localStorage.getItem(this.CART_KEY))||[]}catch(e){return[]}},
+  saveCart(cart){localStorage.setItem(this.CART_KEY,JSON.stringify(cart));this.syncCount();this.renderDrawer()},
+  lineKey(id,size,color){return id+"::"+(size||"")+"::"+( color||"")},
+  add(id,size,color,qty){
+    qty=qty||1;const p=getProduct(id);if(!p)return;
+    const cart=this.getCart();const key=this.lineKey(id,size,color);
+    const ex=cart.find(l=>l.key===key);
+    if(ex){ex.qty+=qty}else{cart.push({key,id,size:size||"",color:color||"",name:p.name,price:p.price,sku:p.sku,image:(p.images&&p.images[0])||"",qty})}
+    this.saveCart(cart);this.toast(p.name+" added");this.openDrawer()
+  },
+  setQty(key,qty){let cart=this.getCart();const l=cart.find(x=>x.key===key);if(!l)return;l.qty=qty;if(l.qty<=0)cart=cart.filter(x=>x.key!==key);this.saveCart(cart)},
+  remove(key){this.saveCart(this.getCart().filter(l=>l.key!==key))},
+  count(){return this.getCart().reduce((s,l)=>s+l.qty,0)},
+  subtotal(){return this.getCart().reduce((s,l)=>s+l.price*l.qty,0)},
+  syncCount(){const c=this.count();document.querySelectorAll(".cart-count").forEach(el=>{el.textContent=c;el.dataset.count=c})},
+  toast(msg){
+    let wrap=document.querySelector(".toast-wrap");
+    const t=document.createElement("div");t.className="toast";
+    t.innerHTML='<span class="tick">✓</span>'+msg;wrap.appendChild(t);
+    requestAnimationFrame(()=>t.classList.add("show"));
+    setTimeout(()=>{t.classList.remove("show");setTimeout(()=>t.remove(),300)},2600)
+  },
+  openDrawer(){document.getElementById("cartDrawer").classList.add("open");document.getElementById("overlay").classList.add("show");document.body.classList.add("no-scroll");this.renderDrawer()},
+  closeDrawer(){document.getElementById("cartDrawer").classList.remove("open");document.getElementById("overlay").classList.remove("show");document.body.classList.remove("no-scroll")},
+  renderDrawer(){
+    const body=document.querySelector(".cart-body");const foot=document.querySelector(".cart-foot");if(!body)return;
+    const cart=this.getCart();
+    if(cart.length===0){
+      body.innerHTML='<div class="cart-empty"><p class="display">Cart is empty</p><p>No pieces yet. The latest drop is waiting.</p><button class="btn btn-blue" style="margin-top:20px" onclick="KVX.closeDrawer();nav(\'shop\')">Shop the drop</button></div>';
+      if(foot)foot.style.display="none";return
+    }
+    if(foot)foot.style.display="block";
+    body.innerHTML=cart.map(l=>`<div class="cart-line"><img class="cart-line-img" src="${l.image}" alt="${l.name}" loading="lazy" onerror="this.style.background='var(--navy-4)';this.removeAttribute('src')"><div class="cart-line-info"><div class="cart-line-name">${l.name}</div><div class="cart-line-meta">${l.sku}${l.size?" · "+l.size:""}${l.color?" · "+l.color:""}</div><div class="cart-line-bottom"><div class="qty"><button onclick="KVX.setQty('${l.key}',${l.qty-1})">−</button><span>${l.qty}</span><button onclick="KVX.setQty('${l.key}',${l.qty+1})">+</button></div><div class="cart-line-price">${this.money(l.price*l.qty)}</div></div><button class="cart-line-remove" onclick="KVX.remove('${l.key}')">Remove</button></div></div>`).join("");
+    const sub=this.subtotal();
+    const sv=foot.querySelector(".cart-subtotal .val");if(sv)sv.textContent=this.money(sub);
+    const sn=foot.querySelector(".cart-ship-note");const rem=Math.max(0,this.FREE_SHIP-sub);
+    if(sn)sn.innerHTML=rem>0?`Add <b>${this.money(rem)}</b> for free US shipping.`:`<b>Free US shipping</b> unlocked.`;
+    if(window.renderCartPayPal)window.renderCartPayPal()
+  }
+};
+
+/* ── 3. ROUTER ── */
+let _shopCat="all",_shopSort="featured";
+
+function nav(page,params){
+  params=params||{};
+  // hide all pages
+  document.querySelectorAll(".page").forEach(p=>p.style.display="none");
+  const pg=document.getElementById("pg-"+page);
+  if(pg)pg.style.display="block";
+  // nav active states
+  document.querySelectorAll("[data-navpage]").forEach(a=>a.classList.toggle("active",a.dataset.navpage===page));
+  // title
+  const titles={home:"Krovex Apparel — Streetwear, Built in Los Angeles",shop:"Shop — Krovex Apparel",product:"Product — Krovex Apparel",about:"About — Krovex Apparel",lookbook:"Lookbook — Krovex Apparel",blog:"Journal — Krovex Apparel",faq:"FAQ — Krovex Apparel","size-guide":"Size Guide — Krovex Apparel",contact:"Contact — Krovex Apparel",shipping:"Shipping & Returns — Krovex Apparel"};
+  document.title=titles[page]||"Krovex Apparel";
+  window.scrollTo({top:0,behavior:"instant"});
+  closeMobileMenu();
+  // page inits
+  if(page==="home"){renderHome()}
+  else if(page==="shop"){_shopCat=params.cat||"all";_shopSort="featured";const ss=document.getElementById("sortSelect");if(ss)ss.value="featured";runShop()}
+  else if(page==="product"){renderPDP(params.id||PRODUCTS[0].id)}
+}
+window.nav=nav;
+
+/* ── 4. CHROME WIRING ── */
+function closeMobileMenu(){document.getElementById("mobileMenu").classList.remove("open");document.body.classList.remove("no-scroll")}
+
+function wireChrome(){
+  document.getElementById("menuOpen").addEventListener("click",()=>{document.getElementById("mobileMenu").classList.add("open");document.body.classList.add("no-scroll")});
+  document.getElementById("menuClose").addEventListener("click",closeMobileMenu);
+  document.getElementById("cartOpen").addEventListener("click",()=>KVX.openDrawer());
+  document.getElementById("cartClose").addEventListener("click",()=>KVX.closeDrawer());
+  document.getElementById("overlay").addEventListener("click",()=>KVX.closeDrawer());
+  document.addEventListener("keydown",e=>{if(e.key==="Escape"){KVX.closeDrawer();closeMobileMenu()}});
+  // newsletter
+  document.getElementById("newsForm").addEventListener("submit",e=>{e.preventDefault();document.getElementById("newsOk").classList.add("show");e.target.reset();setTimeout(()=>document.getElementById("newsOk").classList.remove("show"),6000)});
+  // contact form
+  const cf=document.getElementById("contactForm");
+  if(cf)cf.addEventListener("submit",e=>{e.preventDefault();document.getElementById("contactOk").classList.add("show");cf.reset()});
+  // FAQ accordion
+  document.querySelectorAll(".faq-q").forEach(q=>{q.addEventListener("click",()=>{const item=q.closest(".faq-item");const wasOpen=item.classList.contains("open");document.querySelectorAll(".faq-item").forEach(i=>i.classList.remove("open"));if(!wasOpen)item.classList.add("open")})});
+  // PayPal cart
+  window.renderCartPayPal=function(){
+    const host=document.getElementById("paypal-cart-buttons");
+    if(!host||typeof paypal==="undefined")return;
+    const sub=KVX.subtotal();
+    if(sub<=0){host.innerHTML="";return}
+    host.innerHTML="";
+    try{paypal.Buttons({style:{color:"blue",shape:"rect",label:"checkout",height:46,tagline:false},createOrder:(d,a)=>a.order.create({purchase_units:[{amount:{value:KVX.subtotal().toFixed(2)},description:"Krovex Apparel — Lot 003"}]}),onApprove:(d,a)=>a.order.capture().then(det=>{localStorage.removeItem(KVX.CART_KEY);KVX.syncCount();KVX.renderDrawer();KVX.toast("Order placed — thank you");alert("Thank you, "+(det.payer?.name?.given_name||"friend")+"! Your Krovex order is confirmed. (Demo sandbox.)") }),onError:()=>KVX.toast("Checkout error — try again")}).render("#paypal-cart-buttons")}catch(e){}
+  };
+}
+
+/* ── 5. PRODUCT CARD ── */
+function productCard(p){
+  const badge=p.badge?`<span class="pcard-badge${p.badge==="Bestseller"||p.badge==="Value"?" value":""}">${p.badge}</span>`:"";
+  const was=p.compareAt?`<span class="was">${KVX.money(p.compareAt)}</span>`:"";
+  const dots=(p.colors||[]).slice(0,4).map(c=>`<span class="swatch sw-${c.replace(/[^A-Za-z]/g,"")}" title="${c}"></span>`).join("");
+  const img2=p.images[1]?`<img class="alt" src="${p.images[1]}" alt="" loading="lazy" onerror="this.remove()">`:"";
+  return`<article class="pcard"><div class="pcard-media" onclick="nav('product',{id:'${p.id}'})" role="button" tabindex="0"><div class="pcard-fallback"><span class="fb-mark">Krovex</span><span class="fb-sku">${p.sku}</span></div><img class="main" src="${p.images[0]}" alt="${p.name}" loading="lazy" onerror="this.style.opacity=0">${img2}<span class="pcard-tag">${p.sku}</span>${badge}<div class="pcard-quick"><button onclick="event.stopPropagation();quickAdd('${p.id}')">Quick add</button></div></div><div class="pcard-info"><span class="pcard-name" onclick="nav('product',{id:'${p.id}'})">${p.name}</span><div class="pcard-row"><span class="pcard-price">${was}${KVX.money(p.price)}</span><span class="pcard-dots">${dots}</span></div><span class="pcard-cat">${CATEGORY_LABELS[p.category]} · Drop ${p.drop}</span></div></article>`
+}
+function quickAdd(id){const p=getProduct(id);if(!p)return;KVX.add(id,p.sizes[0]||"",p.colors[0]||"",1)}
+function renderGrid(sel,list){const el=typeof sel==="string"?document.querySelector(sel):sel;if(el)el.innerHTML=list.map(productCard).join("")}
+
+/* ── 6. HOME ── */
+function renderHome(){
+  const featured=PRODUCTS.filter(p=>p.badge==="Bestseller").slice(0,4);
+  renderGrid("#featuredGrid",featured.length?featured:PRODUCTS.slice(0,4));
+  const fresh=PRODUCTS.filter(p=>p.badge==="New").slice(0,8);
+  renderGrid("#newGrid",fresh.length?fresh:PRODUCTS.slice(0,8))
+}
+
+/* ── 7. SHOP ── */
+function shopFilter(cat){
+  _shopCat=cat;
+  document.querySelectorAll(".filter-chip[data-cat]").forEach(c=>c.classList.toggle("active",c.dataset.cat===cat));
+  runShop()
+}
+function shopSort(val){_shopSort=val;runShop()}
+function runShop(){
+  let list=productsByCategory(_shopCat).slice();
+  if(_shopSort==="low")list.sort((a,b)=>a.price-b.price);
+  else if(_shopSort==="high")list.sort((a,b)=>b.price-a.price);
+  else if(_shopSort==="new")list.sort((a,b)=>(b.badge==="New"?1:0)-(a.badge==="New"?1:0));
+  renderGrid("#shopGrid",list);
+  const el=document.getElementById("shopCount");
+  if(el)el.textContent=list.length+" piece"+(list.length!==1?"s":"")
+}
+
+/* ── 8. PRODUCT DETAIL ── */
+function renderPDP(id){
+  const p=getProduct(id)||PRODUCTS[0];
+  const root=document.getElementById("pdpRoot");if(!root)return;
+  document.title=p.name+" — Krovex Apparel";
+  let activeSize="",activeColor=(p.colors&&p.colors[0])||"",qty=1;
+  const off=p.compareAt?Math.round((1-p.price/p.compareAt)*100):0;
+  root.innerHTML=`<div class="breadcrumb"><a onclick="nav('home')">Home</a> / <a onclick="nav('shop',{cat:'${p.category}'})">${CATEGORY_LABELS[p.category]}</a> / <span>${p.name}</span></div>
+<div class="pdp-grid">
+  <div class="pdp-gallery">
+    <div class="pdp-main"><div class="pcard-fallback"><span class="fb-mark">Krovex</span><span class="fb-sku">${p.sku}</span></div><img id="pdpMainImg" src="${p.images[0]}" alt="${p.name}" onerror="this.style.opacity=0"></div>
+    <div class="pdp-thumbs">${p.images.map((src,i)=>`<button class="pdp-thumb ${i===0?"active":""}" data-src="${src}"><img src="${src}" alt="" loading="lazy" onerror="this.closest('.pdp-thumb').style.display='none'"></button>`).join("")}</div>
+  </div>
+  <div class="pdp-info">
+    <div class="mono-sku"><span>${p.sku}</span><span>Drop //${p.drop}</span><span>${CATEGORY_LABELS[p.category]}</span></div>
+    <h1>${p.name}</h1>
+    <div class="pdp-price"><span class="now">${KVX.money(p.price)}</span>${p.compareAt?`<span class="was">${KVX.money(p.compareAt)}</span><span class="off">${off}% off</span>`:""}</div>
+    <p class="pdp-blurb">${p.blurb}</p>
+    <div class="opt-label">Color <span id="colorLabel">${activeColor}</span></div>
+    <div class="color-opts" id="colorOpts">${(p.colors||[]).map((c,i)=>`<button class="color-opt ${i===0?"active":""}" data-color="${c}"><span class="swatch sw-${c.replace(/[^A-Za-z]/g,"")}"></span>${c}</button>`).join("")}</div>
+    <div class="opt-label">Size <span class="req" id="sizeReq" style="display:none">— select a size</span></div>
+    <div class="size-grid" id="sizeGrid">${(p.sizes||[]).map(s=>`<button class="size-opt" data-size="${s}">${s}</button>`).join("")}</div>
+    <div class="pdp-actions">
+      <div class="qty"><button id="qtyMinus">−</button><span id="qtyVal">1</span><button id="qtyPlus">+</button></div>
+      <button class="btn btn-white btn-block" id="addBtn">Add to cart · ${KVX.money(p.price)}</button>
+    </div>
+    <div class="pdp-paypal-wrap"><p class="pdp-paypal-note">// Express checkout</p><div id="paypal-pdp-buttons"></div></div>
+    <div class="pdp-ship-row"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h11v9H3z"/><path d="M14 9h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg> Free US shipping over $150</div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12a9 9 0 0 1 15-6.7L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15 6.7L3 16"/><path d="M3 21v-5h5"/></svg> 30-day returns</div></div>
+    <div class="pdp-details"><h4>Details</h4><ul>${(p.details||[]).map(d=>`<li>${d}</li>`).join("")}</ul></div>
+  </div>
+</div>`;
+  // thumbs
+  root.querySelectorAll(".pdp-thumb").forEach(t=>{t.addEventListener("click",()=>{root.querySelectorAll(".pdp-thumb").forEach(x=>x.classList.remove("active"));t.classList.add("active");const mi=root.querySelector("#pdpMainImg");if(mi)mi.src=t.dataset.src})});
+  // colors
+  root.querySelectorAll(".color-opt").forEach(c=>{c.addEventListener("click",()=>{root.querySelectorAll(".color-opt").forEach(x=>x.classList.remove("active"));c.classList.add("active");activeColor=c.dataset.color;const cl=root.querySelector("#colorLabel");if(cl)cl.textContent=activeColor})});
+  // sizes
+  root.querySelectorAll(".size-opt").forEach(s=>{s.addEventListener("click",()=>{root.querySelectorAll(".size-opt").forEach(x=>x.classList.remove("active"));s.classList.add("active");activeSize=s.dataset.size;const sr=root.querySelector("#sizeReq");if(sr)sr.style.display="none"})});
+  // qty
+  const qv=root.querySelector("#qtyVal");
+  root.querySelector("#qtyMinus").addEventListener("click",()=>{qty=Math.max(1,qty-1);qv.textContent=qty});
+  root.querySelector("#qtyPlus").addEventListener("click",()=>{qty++;qv.textContent=qty});
+  // add
+  root.querySelector("#addBtn").addEventListener("click",()=>{
+    if(p.sizes&&p.sizes.length>1&&p.sizes[0]!=="One Size"&&!activeSize){const sr=root.querySelector("#sizeReq");if(sr)sr.style.display="inline";return}
+    KVX.add(p.id,activeSize||(p.sizes?p.sizes[0]:""),activeColor,qty)
+  });
+  // PDP PayPal express
+  function renderPdpPP(){
+    const host=document.getElementById("paypal-pdp-buttons");
+    if(!host||typeof paypal==="undefined")return;
+    host.innerHTML="";
+    try{paypal.Buttons({style:{color:"white",shape:"rect",label:"pay",height:46,tagline:false},createOrder:(d,a)=>a.order.create({purchase_units:[{amount:{value:(p.price*qty).toFixed(2)},description:`${p.name} (${p.sku})`}]}),onApprove:(d,a)=>a.order.capture().then(det=>{KVX.toast("Order placed — thank you");alert("Thank you, "+(det.payer?.name?.given_name||"friend")+"! Your "+p.name+" is confirmed. (Demo sandbox.)") }),onError:()=>KVX.toast("Checkout error")}).render("#paypal-pdp-buttons")}catch(e){}
+  }
+  if(typeof paypal!=="undefined")renderPdpPP();
+  else window.addEventListener("paypal-ready",renderPdpPP,{once:true});
+  // related
+  const rel=PRODUCTS.filter(x=>x.category===p.category&&x.id!==p.id).slice(0,4);
+  renderGrid("#relatedGrid",rel)
+}
+
+/* ── 9. SIZE TABS ── */
+function sizeTab(id){
+  document.querySelectorAll("[data-sizetab]").forEach(t=>t.classList.toggle("active",t.dataset.sizetab===id));
+  ["tops","bottoms","acc"].forEach(k=>{const el=document.getElementById("sz-"+k);if(el)el.style.display=k===id?"block":"none"})
+}
+
+/* ── 10. INIT ── */
+document.addEventListener("DOMContentLoaded",()=>{
+  wireChrome();
+  KVX.syncCount();
+  KVX.renderDrawer();
+  // show home page
+  document.getElementById("pg-home").style.display="block";
+  renderHome();
+});
+</script>
+</body>
+</html>
